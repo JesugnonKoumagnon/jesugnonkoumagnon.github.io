@@ -1,392 +1,216 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>CV - Jesugnon Koumagnon</title>
-<meta name="description" content="Full CV of Jesugnon David Janvier Koumagnon - Quantitative Data Scientist & Social Policy Researcher across climate resilience, social protection, and development economics in Africa.">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Curriculum vitae</title>
+<meta name="claude:search" content="A full curriculum vitae with a side list of sections: experience, education, skills, certificates and papers, ready to print. A resume page.">
+<meta name="description" content="Curriculum vitae: experience at IMPACT Initiatives, UNICEF and the African School of Economics, education and skills.">
 <link rel="canonical" href="https://jesugnonkoumagnon.github.io/cv.html">
 <link rel="icon" href="favicon.ico" sizes="any">
 <link rel="icon" type="image/png" href="favicon-32.png" sizes="32x32">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
-<meta property="og:title" content="CV - Jesugnon Koumagnon">
-<meta property="og:description" content="Quantitative Data Scientist &amp; Social Policy Researcher - Climate Resilience, Social Protection &amp; Development Economics in Africa.">
-<meta property="og:image" content="og-image.jpg">
+<meta property="og:title" content="Curriculum vitae">
+<meta property="og:description" content="Curriculum vitae: experience at IMPACT Initiatives, UNICEF and the African School of Economics, education and skills.">
+<meta property="og:image" content="https://jesugnonkoumagnon.github.io/og-image.jpg">
+<meta property="og:url" content="https://jesugnonkoumagnon.github.io/cv.html">
 <meta property="og:type" content="website">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:image" content="og-image.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-<style>
-  :root{
-    --ink:#25272C; --paper:#FFFFFF; --panel:#EAFBF5;
-    --mint:#B8F7E4; --mint-deep:#0B7A66; --mint-hover:#086355; --gray:#6B7280; --line:rgba(37,39,44,0.14);
-    --serif:'Fraunces',serif; --sans:'Inter',sans-serif; --mono:'JetBrains Mono',monospace;
-  }
-  *{margin:0;padding:0;box-sizing:border-box;}
-  html{scroll-behavior:smooth;}
-  body{background:var(--paper); color:var(--ink); font-family:var(--sans); line-height:1.6; -webkit-font-smoothing:antialiased;}
-  a{color:inherit; text-decoration:none;}
-  @media (prefers-reduced-motion: reduce){*{animation-duration:0.01ms !important; transition-duration:0.01ms !important;}}
-
-  nav{position:sticky; top:0; z-index:50; display:flex; align-items:center; justify-content:space-between;
-    padding:22px 48px; background:var(--ink); border-bottom:1px solid rgba(255,255,255,0.07);
-    transition:box-shadow .25s ease;}
-  nav.scrolled{box-shadow:0 10px 28px rgba(0,0,0,0.28);}
-  .nav-name{font-family:var(--serif); font-weight:600; font-size:18px; color:#fff;}
-  .nav-links{display:flex; gap:34px; font-size:14px; font-weight:500; align-items:center;}
-  .nav-links a{position:relative; color:rgba(255,255,255,0.72); transition:color .2s, opacity .2s;}
-  .nav-links a:hover{color:#fff;}
-  .nav-links a.active{color:#fff;}
-  .nav-links a.active::after{content:''; position:absolute; left:0; right:0; bottom:-6px; height:2px; background:var(--mint);}
-  .print-btn{font-family:var(--sans); font-weight:600; font-size:13px; background:var(--mint); color:var(--ink); padding:9px 18px; border-radius:3px; transition:background .2s, transform .2s;}
-  .print-btn:hover{background:#fff; transform:translateY(-2px);}
-  @media (max-width:760px){nav{padding:18px 22px;} .nav-links{gap:14px; font-size:12px;}}
-  @media print{nav{display:none;}}
-
-  .cv-wrap{max-width:880px; margin:0 auto; padding:60px 48px 100px;}
-  @media (max-width:760px){.cv-wrap{padding:40px 22px 70px;}}
-
-  .cv-header{border-bottom:2px solid var(--ink); padding-bottom:28px; margin-bottom:36px; position:relative;}
-  .cv-header::before{content:''; position:absolute; left:0; bottom:-2px; width:64px; height:2px; background:var(--mint-deep);}
-  .cv-header h1{font-family:var(--serif); font-weight:700; font-size:clamp(30px,4.2vw,40px); letter-spacing:-0.01em;}
-  .cv-header .role{font-family:var(--mono); font-size:13px; color:var(--mint-deep); margin-top:10px; letter-spacing:0.01em; line-height:1.6; max-width:640px;}
-  .cv-contact{display:flex; flex-wrap:wrap; gap:8px 18px; margin-top:18px; font-size:13px; color:var(--gray);}
-  .cv-contact a{color:var(--ink); border-bottom:1px solid var(--line); transition:border-color .2s, color .2s;}
-  .cv-contact a:hover{color:var(--mint-deep); border-color:var(--mint-deep);}
-  .cv-contact span.sep{opacity:.5;}
-
-  .cv-section{margin-bottom:34px; opacity:0; transform:translateY(14px); transition:opacity .6s ease, transform .6s ease;}
-  .cv-section.in-view{opacity:1; transform:translateY(0);}
-  .cv-section h2{
-    font-family:var(--mono); font-size:12px; letter-spacing:0.09em; text-transform:uppercase;
-    color:var(--mint-deep); margin-bottom:16px; display:flex; align-items:center; gap:10px;
-  }
-  .cv-section h2::after{content:''; flex:1; height:1px; background:var(--line);}
-
-  .quals{padding-left:0; list-style:none;}
-  .quals li{font-size:13.5px; color:#262B3D; padding:5px 0 5px 18px; position:relative; line-height:1.65;}
-  .quals li::before{content:'-'; position:absolute; left:0; color:var(--mint-deep); font-weight:700;}
-  .quals li strong{color:var(--ink); font-weight:600;}
-
-  .entry{display:grid; grid-template-columns:172px 1fr; gap:24px; margin-bottom:24px;}
-  .entry-meta{font-size:12.5px; color:var(--gray); line-height:1.6;}
-  .entry-meta .org{font-weight:600; color:var(--ink); display:block; margin-bottom:2px; font-size:13.5px;}
-  .entry h3{font-family:var(--serif); font-weight:600; font-size:16.5px; margin-bottom:4px;}
-  .entry .sub{font-family:var(--mono); font-size:11px; color:var(--mint-deep); text-transform:uppercase; letter-spacing:0.03em; margin-bottom:9px; display:block;}
-  .entry ul{padding-left:16px;}
-  .entry li{font-size:13px; color:#383F52; padding:3px 0; line-height:1.6;}
-  .entry p.note{font-size:13px; color:#383F52; line-height:1.65;}
-  @media (max-width:640px){.entry{grid-template-columns:1fr; gap:6px;}}
-
-  .skills-tags{display:flex; flex-wrap:wrap; gap:8px;}
-  .skills-tags span{font-family:var(--mono); font-size:12px; color:var(--mint-deep); background:rgba(184,247,228,0.45); padding:5px 11px; border-radius:20px; transition:background .2s, color .2s;}
-  .skills-tags span:hover{background:var(--mint-deep); color:#fff;}
-
-  .pub-list{list-style:none;}
-  .pub-list li{font-size:13px; color:#383F52; padding:10px 0; border-bottom:1px solid var(--line); line-height:1.6;}
-  .pub-list li:last-child{border-bottom:none;}
-  .pub-list li strong{color:var(--ink);}
-  .pub-list .pub-meta{font-family:var(--mono); font-size:10.5px; color:var(--mint-deep); text-transform:uppercase; letter-spacing:0.03em; display:block; margin-bottom:4px;}
-
-  .cert-grid{display:grid; grid-template-columns:repeat(2,1fr); gap:1px; background:var(--line); border:1px solid var(--line); margin-top:8px;}
-  .cert-item{background:var(--paper); padding:14px 18px; display:flex; flex-direction:column; gap:3px; transition:background .2s;}
-  .cert-item:hover{background:var(--panel);}
-  .cert-item strong{font-size:13px; line-height:1.4;}
-  .cert-item span{font-size:11.5px; color:var(--gray);}
-  @media (max-width:640px){.cert-grid{grid-template-columns:1fr;}}
-
-  .intro-note{font-size:13px; color:var(--gray); margin-bottom:14px; line-height:1.6;}
-
-  footer{padding:40px 48px; text-align:center; font-family:var(--mono); font-size:12px; color:var(--gray);}
-
-  /* -- print: exact one-page-flowing output, no blank trailing page -- */
-  @media print{
-    @page{margin:14mm 12mm;}
-    html,body{height:auto !important;}
-    nav, footer, .scroll-progress{display:none !important;}
-    .cv-wrap{max-width:100%; padding:0 !important; margin:0 !important;}
-    .cv-section{
-      opacity:1 !important; transform:none !important; transition:none !important;
-      animation:none !important; margin-bottom:20px !important; break-inside:avoid;
-    }
-    .cv-header{animation:none !important; break-inside:avoid;}
-    .entry{break-inside:avoid;}
-    .cert-grid{break-inside:avoid;}
-    a{color:var(--ink) !important;}
-    .cv-contact a, .cert-item, .quals li::before{color:inherit;}
-  }
-
-  /* -- motion: top scroll-progress bar -- */
-  .scroll-progress{position:fixed; top:0; left:0; height:3px; width:0%; z-index:200;
-    background:linear-gradient(90deg,var(--mint-deep),var(--mint)); transition:width .1s ease-out;}
-
-  /* -- motion: card hover lift (snappier than the entrance transition) -- */
-  .focus-card,.code-card,.glossary-card,.cert-item{transition:opacity .7s cubic-bezier(.16,.84,.44,1), transform .7s cubic-bezier(.16,.84,.44,1);}
-  .focus-card:hover,.code-card:hover,.glossary-card:hover{
-    transform:translateY(-6px); box-shadow:0 16px 32px rgba(37,39,44,0.10);
-    transition:transform .25s ease, box-shadow .25s ease;
-  }
-</style>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,300..600;1,6..72,300..600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/site.css">
 </head>
-<body>
-<div class="scroll-progress" id="scrollProgress"></div>
-
-<nav id="mainNav">
-  <div class="nav-name">Jesugnon Koumagnon</div>
-  <div class="nav-links">
-    <a href="index.html">Home</a>
-    <a href="research.html">Research</a>
-    <a href="talks.html">Talks</a>
-    <a href="cv.html" class="active">CV</a>
-    <a href="javascript:window.print()" class="print-btn">Print / Save PDF</a>
+<body class="on-night">
+<div class="progress" aria-hidden="true"></div>
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="index.html"><b aria-hidden="true">JK</b>Jesugnon Koumagnon</a>
+    <button class="menu" type="button" aria-expanded="false" aria-controls="links" aria-label="Menu"><span></span></button>
+    <nav class="links" id="links" aria-label="Main">
+      <a href="index.html">Home</a>
+      <a href="research.html">Research</a>
+      <a href="reports.html">Reports</a>
+      <a href="talks.html">Talks</a>
+      <a href="cv.html" aria-current="page">CV</a>
+      <a class="cta" href="#contact">Get in touch</a>
+    </nav>
   </div>
-</nav>
-
-<div class="cv-wrap">
-
-  <div class="cv-header">
+</header>
+<main>
+<section class="phead">
+  <div class="wrap">
+    <span class="label">Curriculum vitae</span>
     <h1>Jesugnon David Janvier Koumagnon</h1>
-    <div class="role">Quantitative Data Scientist &amp; Social Policy Researcher | Climate Resilience, Social Protection &amp; Development Economics in Africa</div>
-    <div class="cv-contact">
-      <a href="https://jesugnonkoumagnon.github.io/" target="_blank" rel="noopener">jesugnonkoumagnon.github.io</a>
-      <span class="sep">·</span>
-      <a href="mailto:dkoumagnon@africanschoolofeconomics.com">dkoumagnon@africanschoolofeconomics.com</a>
-      <span class="sep">·</span>
-      <a href="https://www.linkedin.com/in/jesugnon" target="_blank" rel="noopener">LinkedIn</a>
-    </div>
+    <p class="lede">Data Officer, humanitarian research and development economics. Surveys, data quality, market monitoring, poverty and social protection. Nairobi, Kenya, open to relocation. French and English.</p>
+    <div class="btns noprint"><button class="btn main" id="print" type="button">Print or save as PDF</button></div>
   </div>
+</section>
 
-  <div class="cv-section">
-    <h2>Technical Skills</h2>
-    <ul class="quals">
-      <li><strong>Econometrics &amp; Causal Inference:</strong> panel fixed effects, spatial lag/autocorrelation, difference-in-differences, regression discontinuity, RCT design, impact evaluation, discriminant analysis, hypothesis testing</li>
-      <li><strong>Machine Learning &amp; Data Science:</strong> deep learning (CNN, transfer learning), supervised &amp; unsupervised learning, classification and prediction models, ETL pipelines, statistical modelling</li>
-      <li><strong>Data, Survey &amp; GIS Tools:</strong> R, Stata, Python, SQL, Power BI, R Shiny, QGIS, SPSS, SAP, LaTeX, Kobocollect, ODK, CsPro</li>
-      <li><strong>Domain Focus:</strong> climate resilience and conflict, multidimensional poverty and social protection, humanitarian needs assessment (MSNA, JMMI, FSLN, MIA), public finance for children</li>
-      <li><strong>Field Experience:</strong> Benin, Côte d'Ivoire, Ghana, Nigeria, Sudan</li>
-      <li><strong>Languages:</strong> French (fluent), English (fluent, C1)</li>
-    </ul>
-  </div>
+<section class="band">
+  <div class="wrap cvgrid">
+    <nav class="cvside" data-spy aria-label="CV sections">
+      <a href="#profile">Profile</a><a href="#experience">Experience</a><a href="#education">Education</a><a href="#skills">Skills</a><a href="#papers">Papers and projects</a><a href="#training">Certificates</a><a href="#seminars">Seminars</a><a href="#leadership">Leadership</a>
+    </nav>
+    <div>
+      <section class="cvsec" id="profile">
+        <h2>Profile</h2>
+        <p>Data officer with an MSc in Mathematics, Economics and Statistics and more than five years of work on surveys, randomised trials and humanitarian assessments in Benin, Ghana, Côte d'Ivoire, Nigeria and Sudan. I design and program digital data collection in Kobo, ODK and CsPro, train and supervise enumerators, check the data every day while fieldwork is running, and clean and analyse it in R and Stata with scripts that others can rerun. I keep personal data protected, and I report results to partners and donors through dashboards, factsheets and policy briefs.</p>
+      </section>
 
-  <div class="cv-section">
-    <h2>Education</h2>
+      <section class="cvsec" id="experience">
+        <h2>Experience</h2>
+        <div class="job">
+          <h3>Data Officer</h3><span class="when">January 2026 to present</span>
+          <span class="org">IMPACT Initiatives</span>
+          <ul>
+            <li><b>Targeted Market Monitoring (TMM), January to March 2027.</b> FCDO-funded market monitoring at sub-locality level in markets targeted by multi-purpose cash assistance, three rounds, 13 localities in Darfur and Kordofan, with data collected by CCS partners. Research design, tool, data collection monitoring, high-frequency checks, cleaning, analysis and a reader-friendly report.</li>
+            <li><b>Population estimates, South and West Kordofan.</b> Multi-method county estimates for the general population and IDPs: a time-series model on World Bank and WorldPop data (six candidate models chosen by cross-validated MAE, forecasts to 2030), 79 planned key informant interviews and remote sensing for areas that cannot be reached. Data collection and quality checks under way.</li>
+            <li><b>Joint Market Monitoring Initiative (JMMI).</b> Six monthly rounds since July 2026, from survey design and programming through field monitoring, data quality checks, cleaning, analysis and reporting: about 60 districts, 18 food and non-food items, 1,300 to 2,000 traders and 60 to 200 enumerators depending on access.</li>
+            <li><b>JMMI cleaning.</b> Rebuilt the cleaning in R: daily checks flag price outliers against historical trends and units missing from the unit file; cleaning logs in Arabic exported as formatted Excel. Found double conversion and unit mismatches that left about 25% of values wrong for tomatoes, onions, ful masri, water supply and vegetable oil, and moved the correction into the cleaning code.</li>
+            <li><b>Dashboards.</b> A live data collection dashboard on the KoboToolbox API combining price checks and quality checks by district while collection runs, and a findings dashboard on the master analysis file (prices, cost of living, market functionality, stocks and supply chains, December 2023 to now) used by partners and donors.</li>
+            <li><b>Web scraping.</b> R code to collect data from different websites.</li>
+            <li><b>Site mapping and data mapping (Area Based Coordination).</b> Mapped IDP sites across Sudan in a six-month exercise, counting individuals by gender and age group and recording needs; coded sites from GPS coordinates and removed duplicates with distance checks. Reviewed the information system that holds the 4W and feeds one dashboard for partners.</li>
+            <li><b>Movement intention surveys, rounds 1 and 2.</b> About 20 enumerators and about 400 people surveyed, one survey with UNHCR: sampling, data collection monitoring, high-frequency checks for inconsistencies, training material, analysis, tool fixes between rounds, and the move of one tool to UNHCR's server.</li>
+            <li><b>Food Security, Livelihoods and Nutrition Assessment, 10 localities in Kordofan.</b> Research design, tool and sampling; data collection monitoring; when conflict closed some areas, adjusted the design and tool and replaced affected locations in the sample. Cleaning, analysis and pivot tables, with InDesign data merge for the factsheets.</li>
+            <li><b>MSNA and Rapid Needs Assessment.</b> Sampling design, tools and population estimates; data collection monitoring with high-frequency checks, data quality checks, cleaning based on that feedback, new indicators, analysis, IPC tables and pivot tables for reporting.</li>
+            <li><b>Market functionality case study.</b> Wrote the report, with the Cash Working Group, on how market functionality, the Minimum Expenditure Basket and household outcomes relate in four localities, joining JMMI market data (January 2024 to April 2026) with household post-distribution monitoring (August to December 2024).</li>
+            <li><b>Workflows and training.</b> Designed and maintained R-based workflows for data cleaning, descriptive statistics, hypothesis testing, correlation, and regression analysis, used across the assessment portfolio; trained assessment staff on these practices, and on Excel and pivot tables.</li>
+            <li><b>Information products and data protection.</b> Designed dashboards and information products from assessment data for internal teams and external partners. Removed PII from raw data and cleaning files; partners receive data after a data protection form, with one-time code access.</li>
+          </ul>
+        </div>
+        <div class="job">
+          <h3>Social Policy Intern</h3><span class="when">July 2024 to January 2025</span>
+          <span class="org">UNICEF, Abidjan, Côte d'Ivoire</span>
+          <ul>
+            <li>Led the analysis of the EDS 2021 survey data behind the national child poverty report (N-MODA), with the Office National de la Population: 8.6 million children, 62.5% of those under 18, live in multidimensional poverty across 7 dimensions; deprivation is highest at ages 0 to 4 (68%) and higher for girls in health (57%).</li>
+            <li>Linked public spending to child well-being: despite 44% real GDP growth (2019 to 2024), the social sector share of the budget fell from 28.7% to 22.7%, and education's share from 17.3% to 12.4%; a spending scenario projects primary completion recovering to 80.3% in 2025.</li>
+            <li>Built an R Shiny dashboard tracking more than 20 indicators for UNICEF teams, and made 15 to 20 deprivation maps.</li>
+            <li>Wrote two policy briefs, one with more than 10 recommendations, presented at the National Seminar on Multidimensional Poverty. Developed and tested a survey tool on how people see their own poverty. Contributed to Women's Economic Empowerment and Cash Transfer Assistance work in northern Côte d'Ivoire.</li>
+          </ul>
+        </div>
+        <div class="job">
+          <h3>Research and Teaching Assistant</h3><span class="when">January 2023 to September 2025</span>
+          <span class="org">African School of Economics, Abomey-Calavi, Benin</span>
+          <p class="sub">Cervical cancer screening project, February to September 2025</p>
+          <ul>
+            <li>Worked with oncology clinicians at CHUD-B/A Parakou to build a set of 494 annotated colposcopy images (1,800 after augmentation), anonymised under hospital ethics and data protection rules.</li>
+            <li>Compared three deep-learning pipelines (U-Net + SVM, CYENET, VGG-19 transfer learning); the best reached 89.17% accuracy, with a Grad-CAM overlay, and became a real-time web tool in French, English, Fon and Yoruba (React and FastAPI). Presented the findings and a funding case to the research team and partners.</li>
+          </ul>
+          <p class="sub">Household electricity connection RCT, January 2023 to February 2025</p>
+          <ul>
+            <li>Cleaned and managed the census and baseline data in Stata, ran daily data quality checks in the field, built the survey tools, trained enumerators and mapped the sample in QGIS. The trial tested a simpler connection process and a savings plan.</li>
+          </ul>
+          <p class="sub">Teaching assistant, October 2023 to June 2024</p>
+          <ul><li>Led class sessions, graded assignments and mentored students.</li></ul>
+        </div>
+        <div class="job">
+          <h3>Data and Research Assistant</h3><span class="when">November 2020 to April 2021, November 2021 to January 2023</span>
+          <span class="org">Faith Services, Accra, Ghana</span>
+          <ul>
+            <li>Collected, cleaned and reported data from about 12,000 households on how ethnic-group-based action affects access to justice and violence, with focus groups alongside the survey.</li>
+            <li>Supervised about 50 enumerators, worked with 3 partners, built the survey tools in KoboCollect and CsPro, and managed the project databases in SQL and MongoDB. Modelled how youth skills affect employment transitions.</li>
+          </ul>
+        </div>
+        <div class="job">
+          <h3>Data Analyst Intern</h3><span class="when">May to October 2021</span>
+          <span class="org">Directorate General of the Treasury and Public Accounting, Cotonou, Benin</span>
+          <ul><li>Produced weekly and quarterly revenue forecasts and situation reports for the department.</li></ul>
+        </div>
+        <div class="job">
+          <h3>Data Analyst Intern</h3><span class="when">July to September 2020</span>
+          <span class="org">National Institute of Agricultural Research of Benin (INRAB)</span>
+          <ul><li>Ran discriminant analysis in R and built data entry forms in CsPro.</li></ul>
+        </div>
+      </section>
 
-    <div class="entry">
-      <div class="entry-meta"><span class="org">WorldQuant University</span>USA<br>In Progress</div>
-      <div>
-        <h3>Master of Science in Financial Engineering</h3>
-        <ul>
-          <li>Chosen to build advanced technical skills in machine learning, deep learning, and quantitative modelling for use in economic and social-policy analysis.</li>
-          <li>Coursework: Financial Markets &amp; Data Econometrics, Stochastic Modelling, Machine and Deep Learning, Risk and Portfolio Management.</li>
-          <li>Capstone (draft): "Impact of Climate Change on Health Financing Systems in Africa."</li>
+      <section class="cvsec" id="education">
+        <h2>Education</h2>
+        <div class="job"><h3>PhD in Economics</h3><span class="when">Starting January 2027</span><span class="org">Open University of Kenya</span></div>
+        <div class="job"><h3>MSc Financial Engineering</h3><span class="when">In progress, ends January 2027</span><span class="org">WorldQuant University, USA</span><p>Coursework: financial markets and econometrics, stochastic modelling, machine and deep learning, risk and portfolio management. Capstone (draft): "Impact of Climate Change on Health Financing Systems in Africa."</p></div>
+        <div class="job"><h3>MSc Mathematics, Economics and Statistics</h3><span class="when">January 2023 to September 2025</span><span class="org">African School of Economics, Abomey-Calavi, Benin</span><p>Coursework: econometrics, impact evaluation, convexity and optimisation, quantitative finance. Thesis: "Deep Learning for Cervical Cancer Screening: A Web-Based Colposcopy Diagnostic Tool."</p></div>
+        <div class="job"><h3>BSc Applied Statistics</h3><span class="when">December 2017 to December 2020</span><span class="org">Parakou University, Benin</span><p>Thesis: "Impact of Mobile Money Services in Benin's Agricultural Sector: The Case of Smallholder Farmers", using impact-evaluation methods.</p></div>
+        <p class="note">Also: Applied Data Science Lab, WorldQuant University (2023); Professional English, Level C1, Seed Institute of Languages, Accra (2022).</p>
+      </section>
+
+      <section class="cvsec" id="skills">
+        <h2>Skills</h2>
+        <ul class="skills">
+          <li><b>Monitoring and evaluation</b><span>Results-based management (UN Women), indicator dashboards and progress reporting, baseline surveys and RCT fieldwork, impact evaluation, focus groups, policy briefs, partner and donor reporting</span></li>
+          <li><b>Digital data collection</b><span>KoboToolbox, KoboCollect, ODK, CsPro, Survey Solutions (CAPI); questionnaire design and programming; enumerator training and supervision</span></li>
+          <li><b>Data management and quality</b><span>High-frequency checks, daily field checks, cleaning logs, duplicate detection, unique site codes, record linkage across rounds, PII removal, consent and secure data sharing, SQL and MongoDB</span></li>
+          <li><b>Econometrics</b><span>Panel fixed effects, spatial lag and autocorrelation, difference-in-differences, regression discontinuity, RCT design, discriminant analysis, hypothesis testing, time-series forecasting</span></li>
+          <li><b>Machine learning</b><span>Deep learning (CNN, transfer learning), supervised and unsupervised learning, classification and prediction models</span></li>
+          <li><b>Analysis and dashboards</b><span>R, Stata, Python, SQL, SPSS, Excel; Power BI, R Shiny, live dashboards on the KoboToolbox API; web scraping in R; QGIS; LaTeX</span></li>
+          <li><b>Domains</b><span>Humanitarian needs assessments (MSNA, JMMI, TMM, FSLN, movement intentions), market monitoring, population estimation, multidimensional poverty and social protection, climate and conflict, public finance for children</span></li>
+          <li><b>Languages</b><span>French (fluent), English (fluent, C1), Spanish (basic)</span></li>
+          <li><b>Countries of work</b><span>Benin, Côte d'Ivoire, Ghana, Nigeria, Sudan</span></li>
         </ul>
-      </div>
-    </div>
+      </section>
 
-    <div class="entry">
-      <div class="entry-meta"><span class="org">African School of Economics</span>Abomey-Calavi<br>January 2023 - September 2025</div>
-      <div>
-        <h3>Master's Degree in Mathematics, Economics and Statistics</h3>
-        <ul>
-          <li>Coursework: Econometrics, Convexity and Optimization, Impact Evaluation, Quantitative Finance.</li>
-          <li>Thesis: "Deep Learning for Cervical Cancer Screening: A Web-Based Colposcopy Diagnostic Tool." Compared three deep-learning pipelines (U-Net + SVM, CYENET, VGG-19 transfer learning) on 1,800 annotated colposcopy images across six diagnostic classes; the best model reached 89.17% accuracy and was deployed as a real-time, four-language web tool for clinicians.</li>
-          <li>Working paper: "Boko Haram Violence and Climate Change in the Lake Chad Region" - district- and cell-level panel analysis (2009-2022, 92 districts, 4 countries) linking drought and temperature anomalies to conflict intensity. Presented at ASE, 2024.</li>
+      <section class="cvsec" id="papers">
+        <h2>Papers, briefs and projects</h2>
+        <ul class="skills">
+          <li><b>Policy brief, 2026</b><span>"Multidimensional Poverty, Climate and the Economy in WAEMU", 8 countries, 2022 to 2026. <a href="reports.html#waemu">Summary</a></span></li>
+          <li><b>Policy brief, 2026</b><span>"Multidimensional Poverty, Climate and the Economy in Eastern Africa", 18 countries, 2022 to 2026. <a href="reports.html#eastern-africa">Summary</a></span></li>
+          <li><b>Policy brief, 2025</b><span>"Multidimensional Poverty and Social Protection Assistance in Nigeria": 37 states; 47.4% of the poor are not registered for assistance.</span></li>
+          <li><b>Working paper, 2024</b><span>"Boko Haram Violence and Climate Change in the Lake Chad Region": 92 districts, 4 countries, 2009 to 2022. Presented at ASE, 2024.</span></li>
+          <li><b>Code</b><span>High-frequency checks for a savings RCT in Benin (Stata); firm training impact with DiD and RDD (R, about 498 firms, 2010 to 2019); maize yield and MODIS vegetation indices in Benin and Togo (Python, 1999 to 2020).</span></li>
+          <li><b>App, 2026</b><span>Andale Poultry: a phone app that lets poultry farmers log expenses and flock health.</span></li>
         </ul>
-      </div>
-    </div>
+      </section>
 
-    <div class="entry">
-      <div class="entry-meta"><span class="org">Parakou University</span>Parakou<br>December 2017 - December 2020</div>
-      <div>
-        <h3>Bachelor of Science in Applied Statistics</h3>
-        <ul>
-          <li>Coursework: Econometrics, Multidimensional Analysis, Statistics, Programming.</li>
-          <li>Thesis: "Impact of Mobile Money Services in Benin's Agricultural Sector: The Case of Smallholder Farmers" - applied impact-evaluation methods to measure changes in farmer welfare.</li>
+      <section class="cvsec" id="training">
+        <h2>Certificates and training</h2>
+        <div class="certs">
+          <div>Public Finance for Children (PF4C)<span>UNICEF · 2026</span></div>
+          <div>Evaluating Impact in Low- and Middle-Income Countries<span>World Bank Group (WBGx) · 2026</span></div>
+          <div>Data Analytics Certificate, 8 credit hours<span>IBM SkillsBuild / American Council on Education · 2026</span></div>
+          <div>Results-Based Management<span>UN Women · 2024</span></div>
+          <div>Fundamentals of Quantitative Modelling<span>University of Pennsylvania · 2024</span></div>
+          <div>Macroeconomic Diagnostics<span>International Monetary Fund · 2024</span></div>
+          <div>Fundamentals of Reproducible Research<span>DIME, World Bank · 2024</span></div>
+          <div>Managing Successful Field Research<span>DIME, World Bank · 2023</span></div>
+          <div>Development Economics for Sub-Saharan Africa<span>IZA · 2022</span></div>
+          <div>Survey Solutions for CAPI<span>Asian Development Bank · 2022</span></div>
+          <div>Introduction to Machine Learning with Python; Python for Data Science<span>Dataquest · 2022</span></div>
+          <div>Multidimensional Data Analysis with R<span>Institut Agro Rennes-Angers, FUN MOOC · 2020</span></div>
+        </div>
+      </section>
+
+      <section class="cvsec" id="seminars">
+        <h2>Seminars and workshops</h2>
+        <ul class="skills">
+          <li><b>2024</b><span>Workshop on Research Methods and Data Management, African School of Economics</span></li>
+          <li><b>2024</b><span>Seminar on Child Poverty and Policy Responses, UNICEF Côte d'Ivoire, Abidjan</span></li>
+          <li><b>2024</b><span>Evaluation of the Economic Situation in Benin, IMF</span></li>
+          <li><b>2023</b><span>Workshop on Private Sector Evolution, Dr. Andrew Dabalen (Chief Economist, Africa Region, World Bank), ASE</span></li>
         </ul>
-      </div>
-    </div>
+      </section>
 
-    <p class="intro-note">Applied Data Science Lab, WorldQuant University - 2023 &nbsp;|&nbsp; Professional English, Level C1, Seed Institute of Languages, Accra - 2022</p>
-  </div>
-
-  <div class="cv-section">
-    <h2>Professional Experience</h2>
-
-    <div class="entry">
-      <div class="entry-meta"><span class="org">Impact Initiatives</span>Port Sudan<br>January 2026 - Present</div>
-      <div>
-        <h3>Data Officer</h3>
-        <ul>
-          <li>Manage the research cycle for a portfolio of humanitarian assessments across Sudan (Kordofan, Darfur, White Nile), from sampling design through data collection, cleaning, and reporting, working with assessment and GIS teams.</li>
-          <li>Led sampling design and tool preparation for the Multi-Sector Needs Assessment (MSNA) and a Rapid Needs Assessment.</li>
-          <li>Directed data collection and cleaning for a Food Security, Livelihoods and Nutrition Assessment across 10 localities in Kordofan.</li>
-          <li>Ran two displacement-site movement-intention surveys in White Nile and a third across North and West Kordofan and Darfur; mapped IDP sites and disaggregated population figures by gender and age group to flag priority needs by location.</li>
-          <li>Led data collection, cleaning, and analysis for the Joint Market Monitoring Initiative (JMMI) across Sudan.</li>
-          <li>Built a real-time JMMI monitoring dashboard pulling directly from the KoboToolbox API, surfacing data inconsistencies as they occur and tracking price-collection coverage by district during active data collection.</li>
-          <li>Designed and maintained R-based workflows for data cleaning, descriptive statistics, hypothesis testing, correlation, and regression analysis, used across the assessment portfolio; trained assessment staff on these practices.</li>
-          <li>Designed dashboards and information products from assessment data for internal teams and external partners.</li>
+      <section class="cvsec" id="leadership">
+        <h2>Leadership and volunteering</h2>
+        <ul class="skills">
+          <li><b>Student Research Group</b><span>Representative and lead, African School of Economics</span></li>
+          <li><b>SCOMAP</b><span>Farmer assistant: crop development, pest analysis and prediction, market analysis</span></li>
         </ul>
-      </div>
-    </div>
-
-    <div class="entry">
-      <div class="entry-meta"><span class="org">UNICEF</span>Abidjan<br>July 2024 - January 2025</div>
-      <div>
-        <h3>Social Policy Intern</h3>
-        <ul>
-          <li>Led the underlying data analysis for Côte d'Ivoire's official N-MODA (National Multiple Overlapping Deprivation Analysis) report, using EDS 2021 survey data and the MODA methodology across 7 deprivation dimensions for children aged 0-17.</li>
-          <li>Found that 8.6 million children (62.5% of those under 18) experience multidimensional poverty, with deprivation highest among children aged 0-4 (68%) and consistently higher for girls in the health dimension (57%); mapped deprivation by region against the 2016 MICS round.</li>
-          <li>Built a companion analysis linking fiscal and macroeconomic trends to child well-being: despite 44% real GDP growth (2019-2024), the social-sector budget share fell from 28.7% to 22.7%, with education's share dropping from 17.3% to 12.4%; modeled a spending-increase scenario projecting primary completion recovering to 80.3% in 2025.</li>
-          <li>Designed an interactive R Shiny dashboard tracking 20+ social indicators for UNICEF teams, and developed and tested survey tools for poverty data collection.</li>
-          <li>Produced a policy brief with 10+ recommendations for government social programs, presented at the National Seminar on Multidimensional Poverty; contributed to Women's Economic Empowerment and Cash Transfer Assistance initiatives in northern Côte d'Ivoire.</li>
-        </ul>
-      </div>
-    </div>
-
-    <div class="entry">
-      <div class="entry-meta"><span class="org">African School of Economics</span>Abomey-Calavi<br>February - September 2025</div>
-      <div>
-        <h3>Research Assistant</h3>
-        <ul>
-          <li>Collected and processed colposcopy imaging data at CHUD-B/A Parakou hospital to support cervical cancer early detection, with local oncology clinicians.</li>
-          <li>Built and compared three deep-learning classification pipelines (U-Net + SVM, CYENET, VGG-19 transfer learning) on 1,800 annotated images across six diagnostic classes; the best model reached 89.17% accuracy, with a Grad-CAM overlay added to highlight the affected region for clinicians.</li>
-          <li>Deployed the model in a four-language (French, English, Fon, Yoruba) web tool built with React and FastAPI for clinical use.</li>
-          <li>Presented findings and a funding case to the research team and university partners to support scaling the tool beyond Parakou.</li>
-        </ul>
-      </div>
-    </div>
-
-    <div class="entry">
-      <div class="entry-meta"><span class="org">African School of Economics</span>Abomey-Calavi<br>February - August 2024</div>
-      <div>
-        <h3>Research Assistant</h3>
-        <ul>
-          <li>Supported a randomized controlled trial on household electricity-connection decisions: cleaned and analyzed survey and census data in Stata, and mapped treatment distribution in R.</li>
-          <li>Ran daily automated data-quality checks in the field, helped prepare field activities, and trained enumerators.</li>
-          <li>Supported administrative preparation of research files and academic seminars.</li>
-        </ul>
-      </div>
-    </div>
-
-    <div class="entry">
-      <div class="entry-meta"><span class="org">Faith Services</span>Accra, Ghana<br>November 2020 - January 2023</div>
-      <div>
-        <h3>Data and Research Assistant</h3>
-        <ul>
-          <li>Collected, cleaned, and reported on data measuring the impact of ethnic-group-based action on access to justice and on the incidence of violence.</li>
-          <li>Built econometric and machine learning models of economic growth and of the impact of youth skills on employment transitions, for classification and prediction tasks.</li>
-          <li>Created and managed project databases in SQL and MongoDB.</li>
-          <li>Developed data collection tools in CsPro, trained enumerators, and managed RCT data systems.</li>
-        </ul>
-      </div>
+      </section>
     </div>
   </div>
-
-  <div class="cv-section">
-    <h2>Additional Experience</h2>
-    <ul class="quals">
-      <li><strong>Statistics Intern, Directorate General of the Treasury and Public Accounting of Benin, Cotonou (May - October 2021):</strong> produced weekly and quarterly revenue forecasts and department situation reports.</li>
-      <li><strong>Statistics Intern, National Institute of Agricultural Research of Benin, Abomey-Calavi (July - September 2021):</strong> ran discriminant analysis in R; designed CsPro data-entry systems and trained staff on digital collection tools.</li>
-    </ul>
-  </div>
-
-  <div class="cv-section">
-    <h2>Leadership and Volunteering</h2>
-    <ul class="quals">
-      <li>Representative and lead of the Student Research Group, African School of Economics.</li>
-      <li>Farmer Assistant, SCOMAP - crop development, pest analysis and prediction, market analysis.</li>
-    </ul>
-  </div>
-
-  <div class="cv-section">
-    <h2>Training &amp; Certifications</h2>
-    <div class="cert-grid">
-      <div class="cert-item"><strong>Public Finance for Children (PF4C)</strong><span>UNICEF · Online · 2026</span></div>
-      <div class="cert-item"><strong>Evaluating Impact in Low- and Middle-Income Countries</strong><span>World Bank Group (WBGx) · Online · 2026</span></div>
-      <div class="cert-item"><strong>Data Analytics Certificate</strong><span>IBM SkillsBuild / American Council on Education, 8 credit hours (data classification, usability, preparation, inferential statistics, visualization) · Online · 2026</span></div>
-      <div class="cert-item"><strong>Results-Based Management (RBM)</strong><span>UN Women · Online · 2024</span></div>
-      <div class="cert-item"><strong>Fundamentals of Quantitative Modelling</strong><span>University of Pennsylvania · Online · 2024</span></div>
-      <div class="cert-item"><strong>Macroeconomic Diagnostics</strong><span>International Monetary Fund (IMF) · Online · 2024</span></div>
-      <div class="cert-item"><strong>Fundamentals of Reproducible Research</strong><span>DIME, World Bank · Online · 2024</span></div>
-      <div class="cert-item"><strong>Managing Successful Field Research</strong><span>DIME, World Bank · Online · 2023</span></div>
-      <div class="cert-item"><strong>Development Economics for Sub-Saharan Africa</strong><span>Institute of Labor Economics (IZA) · Online · 2022</span></div>
-      <div class="cert-item"><strong>Introduction to Machine Learning with Python; Python for Data Science (Intermediate)</strong><span>Dataquest · Online · 2022</span></div>
-      <div class="cert-item"><strong>Survey Solutions for Computer-Assisted Personal Interviewing (CAPI)</strong><span>Asian Development Bank · Online · 2022</span></div>
-      <div class="cert-item"><strong>Multidimensional Data Analysis with R</strong><span>Institut Agro Rennes-Angers (Agrocampus Ouest) · FUN MOOC · Online · 2020</span></div>
+</section>
+</main>
+<footer id="contact">
+  <div class="wrap">
+    <div><p class="label">Get in touch</p><h2>Open to research collaborations and <em>data and policy roles.</em></h2></div>
+    <div class="contact">
+      <a href="mailto:dkoumagnon@africanschoolofeconomics.com">Email <span class="arrow">&rarr;</span></a>
+      <span class="mail">dkoumagnon@africanschoolofeconomics.com</span>
+      <a href="https://www.linkedin.com/in/jesugnon" target="_blank" rel="noopener">LinkedIn <span class="arrow">&rarr;</span></a>
+      <a href="https://github.com/JesugnonKoumagnon" target="_blank" rel="noopener">GitHub <span class="arrow">&rarr;</span></a>
     </div>
+    <p class="copy">&copy; 2026 Jesugnon David Janvier Koumagnon &middot; Nairobi, Kenya &middot; Last updated December 2026</p>
   </div>
-
-  <div class="cv-section">
-    <h2>Seminars, Workshops &amp; Conferences</h2>
-    <ul class="quals">
-      <li>Workshop on Research Methods and Data Management, African School of Economics, 2024</li>
-      <li>Seminar on Child Poverty and Policy Responses, UNICEF Côte d'Ivoire, Abidjan, 2024</li>
-      <li>Evaluation of the Economic Situation in Benin, IMF, 2024</li>
-      <li>Workshop on Private Sector Evolution, Dr. Andrew Dabalen (Chief Economist, Africa Region, World Bank), ASE, 2023</li>
-    </ul>
-  </div>
-
-  <div class="cv-section">
-    <h2>Research Papers &amp; Working Papers</h2>
-    <ul class="pub-list">
-      <li>
-        <span class="pub-meta">Working Paper · 2024</span>
-        <strong>"Boko Haram Violence and Climate Change in the Lake Chad Region."</strong>
-        District- and cell-level fixed-effects panel analysis (2009-2022, 92 districts, 4 countries) using ACLED conflict data and MODIS/CHIRPS climate data; finds drought and temperature anomalies predict conflict intensity, with the effect nearly doubling in high-cropland districts. Presented at ASE, Abomey-Calavi, 2024.
-      </li>
-      <li>
-        <span class="pub-meta">Policy Brief · 2025</span>
-        <strong>"Multidimensional Poverty and Social Protection Assistance in Nigeria."</strong>
-        State-level analysis (37 states) merging NBS poverty data with social-register and program-beneficiary data; finds 47.4% of Nigeria's poor are unregistered for assistance, with the highest-poverty states receiving the lowest program coverage. Available on request.
-      </li>
-      <li>
-        <strong>High-Frequency Checks for RCT Field Monitoring, Benin Savings RCT.</strong>
-        Stata pipeline for real-time data-quality monitoring during a savings-behavior RCT: duplicate detection, skip-pattern validation, and an attrition funnel, built to catch enumeration issues during fieldwork.
-      </li>
-    </ul>
-  </div>
-
-  <div class="cv-section">
-    <h2>Technical &amp; Applied Projects</h2>
-    <p class="intro-note">Additional applied projects, with code and write-ups on the portfolio linked above:</p>
-    <ul class="quals">
-      <li><strong>Impact of a Targeted Training Program on Firm Performance</strong> - difference-in-differences and regression-discontinuity analysis of a firm-level panel (498 firms, 2010-2019); trained firms saw approximately 38% revenue gains.</li>
-      <li><strong>Maize Yield &amp; Vegetation Indices (MODIS), Benin &amp; Togo</strong> - Python/geospatial analysis linking satellite vegetation indices to maize-yield trends, 1999-2020.</li>
-    </ul>
-  </div>
-
-</div>
-
-<footer>© 2026 Jesugnon David Janvier Koumagnon · Nairobi, Kenya · Last updated September 2026</footer>
-
-<script>
-  const nav = document.getElementById('mainNav');
-  window.addEventListener('scroll', () => {
-    nav.classList.toggle('scrolled', window.scrollY > 10);
-  }, { passive: true });
-
-  const io = new IntersectionObserver((entries) => {
-    entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in-view'); io.unobserve(e.target); } });
-  }, { threshold: 0.08, rootMargin: '0px 0px -40px 0px' });
-  document.querySelectorAll('.cv-section').forEach(el => io.observe(el));
-</script>
-
-
-<script>
-  (function(){
-    var bar = document.getElementById('scrollProgress');
-    function update(){
-      var h = document.documentElement;
-      var scrolled = h.scrollTop;
-      var height = h.scrollHeight - h.clientHeight;
-      var pct = height > 0 ? (scrolled / height) * 100 : 0;
-      if (bar) bar.style.width = pct + '%';
-    }
-    window.addEventListener('scroll', update, {passive:true});
-    window.addEventListener('resize', update);
-    update();
-  })();
-</script>
+</footer>
+<script src="assets/site.js"></script>
 </body>
 </html>

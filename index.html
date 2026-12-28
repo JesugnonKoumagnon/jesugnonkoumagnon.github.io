@@ -1,531 +1,302 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Jesugnon Koumagnon - Researcher & Data Analyst</title>
-<meta name="description" content="Jesugnon David Janvier Koumagnon - researcher and data analyst across development economics, humanitarian data, and applied machine learning: climate and conflict, poverty and social protection, survey/RCT data, and deep learning for health.">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jesugnon Koumagnon</title>
+<meta name="claude:search" content="Personal website of a humanitarian data officer and development economist: current work on market monitoring, displacement and needs assessments, two 2026 regional policy briefs, research projects and a CV. It opens on a deep teal band with a large serif name and an arched portrait, then a small library of two report covers, a numbered explorer of ten current workstreams, a clickable map of Africa on teal, and an editorial list of projects. Warm ivory pages, antique gold accents, Newsreader and Manrope type. A researcher portfolio or academic homepage.">
+<meta name="description" content="Data officer at IMPACT Initiatives and development economist: humanitarian assessments in Sudan, multidimensional poverty, climate and social protection in Africa.">
 <link rel="canonical" href="https://jesugnonkoumagnon.github.io/">
 <link rel="icon" href="favicon.ico" sizes="any">
 <link rel="icon" type="image/png" href="favicon-32.png" sizes="32x32">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
-<meta property="og:title" content="Jesugnon Koumagnon - Researcher & Data Analyst">
-<meta property="og:description" content="Development economics, humanitarian data, and applied machine learning - across climate, poverty, social protection, and health in Sub-Saharan Africa.">
+<meta property="og:title" content="Jesugnon Koumagnon">
+<meta property="og:description" content="Data officer at IMPACT Initiatives and development economist: humanitarian assessments in Sudan, multidimensional poverty, climate and social protection in Africa.">
 <meta property="og:image" content="https://jesugnonkoumagnon.github.io/og-image.jpg">
 <meta property="og:url" content="https://jesugnonkoumagnon.github.io/">
 <meta property="og:type" content="website">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Jesugnon Koumagnon - Researcher & Data Analyst">
-<meta name="twitter:description" content="Development economics, humanitarian data, and applied machine learning across Sub-Saharan Africa.">
-<meta name="twitter:image" content="https://jesugnonkoumagnon.github.io/og-image.jpg">
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "Person",
-  "name": "Jesugnon Koumagnon",
-  "alternateName": "Jesugnon David Janvier Koumagnon",
-  "url": "https://jesugnonkoumagnon.github.io/",
-  "image": "https://jesugnonkoumagnon.github.io/og-image.jpg",
-  "jobTitle": "Quantitative Data Scientist & Social Policy Researcher",
-  "email": "mailto:dkoumagnon@africanschoolofeconomics.com",
-  "worksFor": {
-    "@type": "Organization",
-    "name": "Impact Initiatives"
-  },
-  "alumniOf": [
-    { "@type": "CollegeOrUniversity", "name": "African School of Economics" },
-    { "@type": "CollegeOrUniversity", "name": "WorldQuant University" },
-    { "@type": "CollegeOrUniversity", "name": "Parakou University" }
-  ],
-  "sameAs": [
-    "https://www.linkedin.com/in/jesugnon",
-    "https://github.com/JesugnonKoumagnon"
-  ]
-}
-</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-<style>
-  :root{
-    --ink:#25272C;
-    --paper:#FFFFFF;
-    --panel:#EAFBF5;
-    --mint:#B8F7E4;
-    --mint-deep:#0B7A66;
-    --mint-hover:#086355;
-    --gray:#6B7280;
-    --line: rgba(37,39,44,0.14);
-    --serif: 'Fraunces', serif;
-    --sans: 'Inter', sans-serif;
-    --mono: 'JetBrains Mono', monospace;
-  }
-  *{margin:0;padding:0;box-sizing:border-box;}
-  html{scroll-behavior:smooth;}
-  body{
-    background:var(--paper);
-    color:var(--ink);
-    font-family:var(--sans);
-    line-height:1.6;
-    -webkit-font-smoothing:antialiased;
-  }
-  a{color:inherit;text-decoration:none;}
-  @media (prefers-reduced-motion: reduce){
-    *{animation-duration:0.01ms !important; transition-duration:0.01ms !important;}
-  }
-
-  nav{
-    position:sticky; top:0; z-index:50;
-    display:flex; align-items:center; justify-content:space-between;
-    padding:22px 48px;
-    background:var(--ink);
-    border-bottom:1px solid rgba(255,255,255,0.07);
-  }
-  .nav-name{font-family:var(--serif); font-weight:600; font-size:18px; letter-spacing:0.01em; color:#fff;}
-  .nav-links{display:flex; gap:34px; font-size:14px; font-weight:500;}
-  .nav-links a{position:relative; color:rgba(255,255,255,0.72); transition:color .2s, opacity .2s;}
-  .nav-links a:hover{color:#fff;}
-  .nav-links a.active{color:#fff;}
-  .nav-links a.active::after{
-    content:''; position:absolute; left:0; right:0; bottom:-6px; height:2px; background:var(--mint);
-  }
-  @media (max-width:560px){
-    nav{padding:16px 20px;}
-    .nav-links{gap:16px; font-size:12.5px;}
-    .nav-name{font-size:16px;}
-  }
-
-  .hero{
-    padding:80px 48px 70px;
-    max-width:1180px; margin:0 auto;
-    display:grid; grid-template-columns:1.15fr 0.85fr; gap:60px; align-items:center;
-  }
-  .eyebrow{
-    font-family:var(--mono); font-size:12.5px; letter-spacing:0.08em; color:var(--mint-deep);
-    text-transform:uppercase; margin-bottom:16px; display:flex; align-items:center; gap:10px;
-  }
-  .eyebrow::before{content:'';width:18px;height:1px;background:var(--mint-deep);}
-  .hero h1{
-    font-family:var(--serif); font-weight:600; font-size:clamp(34px,4.6vw,52px);
-    line-height:1.08; letter-spacing:-0.01em; margin-bottom:6px;
-  }
-  .hero h1 em{font-style:italic; font-weight:500; color:var(--mint-deep);}
-  .hero .role-line{
-    font-family:var(--mono); font-size:14px; color:var(--gray); margin-bottom:22px; line-height:1.6;
-  }
-  .hero .role-line strong{color:var(--ink); font-weight:600;}
-  .hero p.summary{
-    font-size:16.5px; color:#262B3D; max-width:540px; margin-bottom:28px; line-height:1.7;
-  }
-  .hero-cta{display:flex; gap:14px; flex-wrap:wrap; margin-bottom:26px;}
-  .btn{
-    font-family:var(--sans); font-weight:600; font-size:14.5px;
-    padding:13px 26px; border-radius:3px; display:inline-flex; align-items:center; gap:8px;
-    transition:transform .2s, box-shadow .2s;
-  }
-  .btn-primary{background:var(--ink); color:var(--paper);}
-  .btn-primary:hover{transform:translateY(-2px); box-shadow:0 6px 18px rgba(37,39,44,0.22);}
-  .btn-ghost{border:1px solid var(--line); color:var(--ink);}
-  .btn-ghost:hover{border-color:var(--ink); transform:translateY(-2px);}
-  .hero-contact{display:flex; gap:22px; flex-wrap:wrap; font-size:13.5px; font-weight:600;}
-  .hero-contact a{color:var(--mint-deep); padding-bottom:2px; border-bottom:1.5px solid transparent; transition:border-color .2s;}
-  .hero-contact a:hover{border-color:var(--mint-deep);}
-
-  .hero-photo{display:flex; justify-content:center;}
-  .photo-frame{
-    width:100%; max-width:300px; aspect-ratio:4/5; border-radius:6px; overflow:hidden;
-    background:var(--panel); border:1px solid var(--line);
-  }
-  .photo-frame img{width:100%; height:100%; object-fit:cover; display:block;}
-
-  @media (max-width:900px){
-    .hero{grid-template-columns:1fr; padding:56px 24px 44px; gap:32px;}
-    .hero-photo{order:-1;}
-    .photo-frame{max-width:220px;}
-  }
-
-  section{padding:64px 48px; max-width:1180px; margin:0 auto;}
-  @media (max-width:760px){section{padding:48px 22px;}}
-  .section-head{margin-bottom:40px; max-width:640px;}
-  .section-head .eyebrow{margin-bottom:14px;}
-  .section-head h2{font-family:var(--serif); font-weight:600; font-size:clamp(26px,3.2vw,36px); letter-spacing:-0.01em;}
-  .section-head h2 em{font-style:italic; color:var(--mint-deep); font-weight:500;}
-  .divider{height:1px; background:var(--line); max-width:1180px; margin:0 auto;}
-
-  .focus-grid{display:grid; grid-template-columns:repeat(2,1fr); gap:1px; background:var(--line); border:1px solid var(--line);}
-  .focus-card{background:var(--paper); padding:32px;}
-  .focus-card .tag{
-    font-family:var(--mono); font-size:11.5px; color:var(--mint-deep); letter-spacing:0.05em; text-transform:uppercase;
-  }
-  .focus-card h3{font-family:var(--serif); font-size:20px; font-weight:600; margin:12px 0 10px;}
-  .focus-card p{font-size:14.5px; color:var(--gray); line-height:1.65;}
-  @media (max-width:760px){.focus-grid{grid-template-columns:1fr;}}
-
-  .project-row{
-    display:grid; grid-template-columns:90px 1fr; gap:28px;
-    padding:30px 24px; margin:0 -24px; border-bottom:1px solid var(--line);
-    border-radius:6px; transition:background .25s ease, transform .25s ease, box-shadow .25s ease;
-  }
-  .project-row:first-child{border-top:1px solid var(--line);}
-  .project-row:hover{
-    background:var(--panel);
-    transform:translateY(-2px);
-    box-shadow:0 8px 20px rgba(37,39,44,0.06);
-  }
-  .project-row .pdate{font-family:var(--mono); font-size:13px; color:var(--gray); padding-top:4px;}
-  .project-row h3{font-family:var(--serif); font-size:21px; font-weight:600; margin-bottom:10px;}
-  .project-row h3 a{border-bottom:1.5px solid transparent; transition:border-color .2s;}
-  .project-row h3 a:hover{border-color:var(--mint-deep);}
-  .project-row p{font-size:15px; color:#383F52; max-width:760px; margin-bottom:14px; line-height:1.7;}
-  .pill-row{display:flex; gap:8px; flex-wrap:wrap;}
-  .pill{
-    font-family:var(--mono); font-size:11px; color:var(--mint-deep); background:rgba(184,247,228,0.45);
-    padding:4px 10px; border-radius:20px; letter-spacing:0.02em;
-  }
-  .row-links{margin-top:14px; display:flex; gap:18px; font-size:13.5px; font-weight:600;}
-  .row-links a{color:var(--mint-deep);}
-  .row-links a:hover{text-decoration:underline;}
-  @media (max-width:600px){
-    .project-row{grid-template-columns:1fr; gap:8px;}
-  }
-
-  .skills-strip{background:var(--ink); color:var(--paper);}
-  .skills-strip .section-head h2{color:var(--paper);}
-  .skills-strip .eyebrow{color:#B8F7E4;}
-  .skills-strip .eyebrow::before{background:#B8F7E4;}
-  .skill-cols{display:grid; grid-template-columns:repeat(3,1fr); gap:40px;}
-  .skill-cols h4{font-family:var(--mono); font-size:12px; letter-spacing:0.06em; text-transform:uppercase; color:#B8F7E4; margin-bottom:16px;}
-  .skill-cols ul{list-style:none;}
-  .skill-cols li{font-size:14.5px; padding:7px 0; border-bottom:1px solid rgba(255,255,255,0.1); color:#CFEFE7;}
-  @media (max-width:760px){.skill-cols{grid-template-columns:1fr; gap:28px;}}
-
-  footer{padding:54px 48px; text-align:center;}
-  footer .eyebrow{justify-content:center;}
-  footer .eyebrow::before{display:none;}
-  footer h2{font-family:var(--serif); font-size:clamp(24px,3vw,32px); font-weight:600; margin-bottom:18px;}
-  footer .contact-links{display:flex; gap:28px; justify-content:center; flex-wrap:wrap; font-size:14.5px; font-weight:600; margin-top:8px;}
-  footer .contact-links a{padding-bottom:3px; border-bottom:1.5px solid transparent; transition:border-color .2s;}
-  footer .contact-links a:hover{border-color:var(--mint-deep);}
-  footer .copyright{margin-top:40px; font-family:var(--mono); font-size:12px; color:var(--gray);}
-
-  /* -- motion: nav shrink on scroll -- */
-  nav{transition:box-shadow .25s ease;}
-  nav.scrolled{box-shadow:0 10px 28px rgba(0,0,0,0.28);}
-
-  /* -- motion: scroll-reveal for repeating content blocks -- */
-  .focus-card,.project-row,.entry,.paper,.code-card,.glossary-card,.talk-item,.cert-item{
-    opacity:0; transform:translateY(18px);
-    transition:opacity .7s cubic-bezier(.16,.84,.44,1), transform .7s cubic-bezier(.16,.84,.44,1);
-  }
-  .focus-card.in-view,.project-row.in-view,.entry.in-view,.paper.in-view,.code-card.in-view,.glossary-card.in-view,.talk-item.in-view,.cert-item.in-view{
-    opacity:1; transform:translateY(0);
-  }
-
-  /* -- motion: page-load entrance for the header area -- */
-  .hero,.page-head{animation:pageIn .8s cubic-bezier(.16,.84,.44,1) both;}
-  @keyframes pageIn{from{opacity:0; transform:translateY(12px);} to{opacity:1; transform:translateY(0);}}
-
-  .hero-photo{position:relative;}
-  .hero-photo::before{
-    content:''; position:absolute; inset:-32px; z-index:-1; border-radius:50%;
-    background:radial-gradient(circle at 32% 28%, rgba(184,247,228,0.55), transparent 62%),
-               radial-gradient(circle at 68% 72%, rgba(37,39,44,0.12), transparent 62%);
-    filter:blur(28px);
-    animation:blobPulse 9s ease-in-out infinite;
-  }
-  @keyframes blobPulse{0%,100%{transform:scale(1);} 50%{transform:scale(1.07);}}
-
-  /* -- motion: top scroll-progress bar -- */
-  .scroll-progress{position:fixed; top:0; left:0; height:3px; width:0%; z-index:200;
-    background:linear-gradient(90deg,var(--mint-deep),var(--mint)); transition:width .1s ease-out;}
-
-  /* -- motion: card hover lift (snappier than the entrance transition) -- */
-  .focus-card,.code-card,.glossary-card,.cert-item{transition:opacity .7s cubic-bezier(.16,.84,.44,1), transform .7s cubic-bezier(.16,.84,.44,1);}
-  .focus-card:hover,.code-card:hover,.glossary-card:hover{
-    transform:translateY(-6px); box-shadow:0 16px 32px rgba(37,39,44,0.10);
-    transition:transform .25s ease, box-shadow .25s ease;
-  }
-
-  /* -- motion: staggered hero entrance -- */
-  .hero{animation:none; opacity:1;}
-  .hero > div:first-child > *{opacity:0; animation:heroIn .8s cubic-bezier(.16,.84,.44,1) forwards;}
-  .hero > div:first-child > *:nth-child(1){animation-delay:.05s}
-  .hero > div:first-child > *:nth-child(2){animation-delay:.15s}
-  .hero > div:first-child > *:nth-child(3){animation-delay:.28s}
-  .hero > div:first-child > *:nth-child(4){animation-delay:.38s}
-  .hero > div:first-child > *:nth-child(5){animation-delay:.48s}
-  .hero > div:first-child > *:nth-child(6){animation-delay:.56s}
-  .hero-photo{opacity:0; animation:heroIn 1s cubic-bezier(.16,.84,.44,1) .3s forwards;}
-  @keyframes heroIn{from{opacity:0; transform:translateY(16px);} to{opacity:1; transform:translateY(0);}}
-
-  /* -- motion: impact stats strip -- */
-  .stats-strip{background:var(--panel); border-top:1px solid var(--line); border-bottom:1px solid var(--line);}
-  .stats-grid{display:grid; grid-template-columns:repeat(4,1fr); gap:1px; background:var(--line); max-width:1180px; margin:0 auto;}
-  .stat-card{background:var(--panel); padding:36px 28px; text-align:center;}
-  .stat-num{font-family:var(--serif); font-weight:700; font-size:clamp(28px,3.4vw,40px); color:var(--ink); line-height:1;}
-  .stat-num span.suffix{color:var(--mint-hover);}
-  .stat-label{margin-top:10px; font-size:12.5px; color:var(--gray); line-height:1.5;}
-  @media (max-width:760px){.stats-grid{grid-template-columns:repeat(2,1fr);}}
-</style>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,300..600;1,6..72,300..600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/site.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Person","name":"Jesugnon Koumagnon","alternateName":"Jesugnon David Janvier Koumagnon","url":"https://jesugnonkoumagnon.github.io/","image":"https://jesugnonkoumagnon.github.io/og-image.jpg","jobTitle":"Data Officer","worksFor":{"@type":"Organization","name":"IMPACT Initiatives"},"alumniOf":[{"@type":"CollegeOrUniversity","name":"African School of Economics"},{"@type":"CollegeOrUniversity","name":"Parakou University"}],"sameAs":["https://www.linkedin.com/in/jesugnon","https://github.com/JesugnonKoumagnon"]}
+</script>
 </head>
-<body>
-<div class="scroll-progress" id="scrollProgress"></div>
-
-<nav>
-  <div class="nav-name">Jesugnon Koumagnon</div>
-  <div class="nav-links">
-    <a href="index.html" class="active">Home</a>
-    <a href="research.html">Research</a>
-    <a href="talks.html">Talks</a>
-    <a href="cv.html">CV</a>
+<body class="on-night">
+<div class="progress" aria-hidden="true"></div>
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="index.html"><b aria-hidden="true">JK</b>Jesugnon Koumagnon</a>
+    <button class="menu" type="button" aria-expanded="false" aria-controls="links" aria-label="Menu"><span></span></button>
+    <nav class="links" id="links" aria-label="Main">
+      <a href="index.html" aria-current="page">Home</a>
+      <a href="research.html">Research</a>
+      <a href="reports.html">Reports</a>
+      <a href="talks.html">Talks</a>
+      <a href="cv.html">CV</a>
+      <a class="cta" href="#contact">Get in touch</a>
+    </nav>
   </div>
-</nav>
-
+</header>
+<main>
 <section class="hero">
-  <div>
-    <div class="eyebrow">Researcher &amp; Data Analyst</div>
-    <h1>Jesugnon David<br>Janvier <em>Koumagnon</em></h1>
-    <div class="role-line"><strong>Data Officer</strong> · Impact Initiatives · Nairobi, Kenya</div>
-    <p class="summary">I'm a researcher and data analyst working across development economics, humanitarian response, and applied machine learning. My work runs from climate-and-conflict econometrics and child-poverty &amp; social-protection analysis, through survey and RCT data systems, to deep-learning tools for health - using R, Stata, Python and GIS across Benin, Côte d'Ivoire, Nigeria, Sudan, and the Lake Chad basin.</p>
-    <div class="hero-cta">
-      <a href="research.html" class="btn btn-primary">View Research →</a>
-      <a href="cv.html" class="btn btn-ghost">Download CV</a>
-    </div>
-    <div class="hero-contact">
-      <a href="mailto:dkoumagnon@africanschoolofeconomics.com">Email</a>
-      <a href="https://www.linkedin.com/in/jesugnon" target="_blank" rel="noopener">LinkedIn</a>
-      <a href="https://github.com/JesugnonKoumagnon" target="_blank" rel="noopener">GitHub</a>
-    </div>
-  </div>
-  <div class="hero-photo">
-    <div class="photo-frame">
-      <img src="images/headshot.jpg" alt="Jesugnon David Janvier Koumagnon">
-    </div>
-  </div>
-</section>
-
-<section class="stats-strip">
-  <div class="stats-grid">
-    <div class="stat-card"><div class="stat-num"><span class="count" data-target="92" data-decimals="0">0</span></div><div class="stat-label">Districts studied in the Lake Chad climate &amp; conflict panel</div></div>
-    <div class="stat-card"><div class="stat-num"><span class="count" data-target="89.17" data-decimals="2">0</span><span class="suffix">%</span></div><div class="stat-label">Model accuracy, cervical-cancer screening tool</div></div>
-    <div class="stat-card"><div class="stat-num"><span class="count" data-target="8.6" data-decimals="1">0</span><span class="suffix">M</span></div><div class="stat-label">Children measured in multidimensional poverty, Côte d'Ivoire N-MODA</div></div>
-    <div class="stat-card"><div class="stat-num"><span class="count" data-target="47.4" data-decimals="1">0</span><span class="suffix">%</span></div><div class="stat-label">Of Nigeria's poor unregistered for social assistance</div></div>
-  </div>
-</section>
-
-<div class="divider"></div>
-
-<section>
-  <div class="section-head">
-    <div class="eyebrow">What I work on</div>
-    <h2>Four threads across my <em>work.</em></h2>
-  </div>
-  <div class="focus-grid">
-    <div class="focus-card">
-      <div class="tag">Climate, Environment &amp; Conflict</div>
-      <h3>Does a drying climate fuel violence?</h3>
-      <p>Panel econometrics linking temperature, rainfall, and vegetation anomalies to conflict intensity - tested at district and grid-cell level across the Lake Chad basin (Cameroon, Chad, Niger, Nigeria).</p>
-    </div>
-    <div class="focus-card">
-      <div class="tag">Poverty &amp; Social Protection</div>
-      <h3>Who do safety nets actually reach?</h3>
-      <p>Measuring child and multidimensional poverty and the gap between where deprivation is worst and where assistance is delivered - from Côte d'Ivoire's official N-MODA report to Nigeria's social register.</p>
-    </div>
-    <div class="focus-card">
-      <div class="tag">Applied Machine Learning</div>
-      <h3>Can AI extend scarce clinical expertise?</h3>
-      <p>Deep learning for health in low-resource settings - including a web-based tool that classifies colposcopy images for cervical-cancer screening and shows clinicians where the lesion is.</p>
-    </div>
-    <div class="focus-card">
-      <div class="tag">Survey, RCT &amp; Field Data</div>
-      <h3>Turning messy field data into evidence.</h3>
-      <p>Survey and sampling design, RCT high-frequency quality checks, and humanitarian needs-assessment pipelines - built with R, Stata, and tools like Kobo, ODK, and CsPro across multi-country operations.</p>
-    </div>
-  </div>
-</section>
-
-<div class="divider"></div>
-
-<section>
-  <div class="section-head">
-    <div class="eyebrow">Selected work</div>
-    <h2>Recent <em>projects.</em></h2>
-  </div>
-
-  <div class="project-row">
-    <div class="pdate">2026 - Present</div>
-    <div>
-      <h3><a href="research.html#impact">Data Officer, Impact Initiatives - Sudan</a></h3>
-      <p>Research cycle management across a portfolio of humanitarian assessments in Sudan - MSNA and Rapid Needs Assessment design, food security/livelihoods data collection in Kordofan, displacement-site mapping, and the JMMI dashboard.</p>
-      <div class="pill-row"><span class="pill">R</span><span class="pill">Survey Design</span><span class="pill">Sampling</span><span class="pill">Dashboard Design</span></div>
-      <div class="row-links"><a href="research.html#impact">Read more ↗</a></div>
-    </div>
-  </div>
-
-  <div class="project-row">
-    <div class="pdate">2026</div>
-    <div>
-      <h3><a href="research.html#poultry">Andale Poultry - Farm Expense &amp; Health Tracker</a></h3>
-      <p>A Progressive Web App that helps poultry farmers track their expenses and spending alongside their flock's health, installable straight to a phone's home screen like a native app.</p>
-      <div class="pill-row"><span class="pill">Progressive Web App</span><span class="pill">Vite</span><span class="pill">Base44</span></div>
-      <div class="row-links"><a href="https://jesugnonkoumagnon.github.io/AndalePoultry/" target="_blank" rel="noopener">Open app ↗</a><a href="research.html#poultry">Read more ↗</a></div>
-    </div>
-  </div>
-
-  <div class="project-row">
-    <div class="pdate">2025</div>
-    <div>
-      <h3><a href="research.html#cervical">Deep Learning for Cervical Cancer Screening - Benin</a></h3>
-      <p>Master's thesis: compared three deep-learning pipelines to classify colposcopy images across six diagnostic classes (best: VGG-19, 89.17% accuracy), then deployed the model as a real-time, multilingual web tool for clinicians at the Parakou hospital (CHUD-B/A).</p>
-      <div class="pill-row"><span class="pill">Python</span><span class="pill">Deep Learning</span><span class="pill">VGG-19 / CNN</span><span class="pill">React / FastAPI</span></div>
-      <div class="row-links"><a href="papers/Cervical_Cancer_Colposcopy_Diagnostic_Tool.pdf" target="_blank" rel="noopener">View thesis ↗</a><a href="research.html#cervical">Read more ↗</a></div>
-    </div>
-  </div>
-
-  <div class="project-row">
-    <div class="pdate">2025</div>
-    <div>
-      <h3><a href="research.html#nigeria">Multidimensional Poverty &amp; Social Protection in Nigeria</a></h3>
-      <p>State-level analysis showing that Nigeria's highest-poverty states receive the lowest social assistance coverage - a targeting mismatch visible across 37 states and 3 national programs.</p>
-      <div class="pill-row"><span class="pill">R</span><span class="pill">NBS MPI Data</span><span class="pill">Choropleth Mapping</span></div>
-      <div class="row-links"><a href="research.html#nigeria">Read brief ↗</a></div>
-    </div>
-  </div>
-
-  <div class="project-row">
-    <div class="pdate">2024 - 2025</div>
-    <div>
-      <h3><a href="research.html#unicef">N-MODA: Child Poverty Analysis, Côte d'Ivoire</a></h3>
-      <p>Led the underlying data analysis for Côte d'Ivoire's official N-MODA report - 8.6 million children (62.5%) found to be multidimensionally poor. Published by the Ministry of Economy, Plan &amp; Development with UNICEF.</p>
-      <div class="pill-row"><span class="pill">R</span><span class="pill">EDS Survey Data</span><span class="pill">MODA Methodology</span><span class="pill">UNICEF</span></div>
-      <div class="row-links"><a href="https://kjjesugnon.shinyapps.io/Indicators/" target="_blank" rel="noopener">Live dashboard ↗</a></div>
-    </div>
-  </div>
-
-  <div class="project-row">
-    <div class="pdate">2024 - 2025</div>
-    <div>
-      <h3><a href="research.html#socioeco">Budgets, Growth &amp; Child Well-Being, Côte d'Ivoire</a></h3>
-      <p>Companion analysis to N-MODA: despite 44% GDP growth (2019-2024), social-sector budget share fell from 28.7% to 22.7% - with a simulation projecting education recovery under increased 2025 spending.</p>
-      <div class="pill-row"><span class="pill">R</span><span class="pill">Fiscal Data</span><span class="pill">Elasticity Simulation</span></div>
-      <div class="row-links"><a href="research.html#socioeco">Read more ↗</a></div>
-    </div>
-  </div>
-
-  <div class="project-row">
-    <div class="pdate">2024</div>
-    <div>
-      <h3><a href="research.html#lakechad">Boko Haram Violence &amp; Climate Change in the Lake Chad Region</a></h3>
-      <p>District- and cell-level fixed-effects panel models (2009-2022, 92 districts) testing whether temperature, drought, and vegetation anomalies predict Boko Haram conflict intensity - and whether cropland share amplifies that effect.</p>
-      <div class="pill-row"><span class="pill">R</span><span class="pill">ACLED</span><span class="pill">MODIS / CHIRPS</span><span class="pill">Panel FE</span><span class="pill">Spatial Lag</span></div>
-      <div class="row-links"><a href="papers/Boko_Haram_Climate_Lake_Chad.pdf" target="_blank" rel="noopener">View paper ↗</a></div>
-    </div>
-  </div>
-</section>
-
-<div class="divider"></div>
-
-<section class="skills-strip">
-  <div class="section-head">
-    <div class="eyebrow">Toolkit</div>
-    <h2>Methods &amp; <em>data.</em></h2>
-  </div>
-  <div class="skill-cols">
-    <div>
-      <h4>Econometric Methods</h4>
-      <ul>
-        <li>Panel Fixed Effects</li>
-        <li>Spatial Lag / Spatial Autocorrelation</li>
-        <li>Causal Inference &amp; RCT Design</li>
-        <li>Impact Evaluation</li>
+  <div class="wrap">
+    <div class="copy">
+      <span class="label">Humanitarian data and development economics</span>
+      <h1>Jesugnon David <em>Janvier Koumagnon</em></h1>
+      <p class="role"><b>Data Officer, IMPACT Initiatives</b> · work across Sudan · based in Nairobi, Kenya</p>
+      <p class="sum">I take surveys and humanitarian assessments from design to final report: building the tools, supervising fieldwork, checking the data every day while collection runs, and cleaning and analysing it in R, Stata and Python with scripts others can rerun. I also write on poverty, climate and social protection in Africa.</p>
+      <ul class="status">
+        <li><b>Now</b><span>Market monitoring, population estimates, site mapping and needs assessments in Sudan</span></li>
+        <li><b>January 2027</b><span>Starting a PhD in Economics at the Open University of Kenya</span></li>
+        <li><b>New</b><span><a href="reports.html">Two regional policy briefs</a> on poverty, climate and the economy</span></li>
       </ul>
+      <div class="btns">
+        <a class="btn main" href="research.html">See my work <span class="arrow">&rarr;</span></a>
+        <a class="btn" href="reports.html">Read the briefs</a>
+      </div>
     </div>
-    <div>
-      <h4>Data &amp; ML</h4>
-      <ul>
-        <li>Survey-to-Map Aggregation</li>
-        <li>Satellite Data (MODIS, CHIRPS)</li>
-        <li>Machine &amp; Deep Learning</li>
-        <li>Statistical Modelling</li>
-      </ul>
-    </div>
-    <div>
-      <h4>Tools &amp; Languages</h4>
-      <ul>
-        <li>R · Stata · Python · SQL</li>
-        <li>Power BI · R Shiny</li>
-        <li>Kobocollect · CsPro · ODK</li>
-        <li>LaTeX</li>
-      </ul>
+    <figure class="photo">
+      <div class="frame"><img src="images/headshot.jpg" alt="Portrait of Jesugnon Koumagnon" width="1050" height="1050"></div>
+      <figcaption><span><i aria-hidden="true"></i>Open to new roles</span><span>French and English</span></figcaption>
+    </figure>
+  </div>
+  <div class="wrap">
+    <div class="stats">
+      <div><b><span data-count="60">60</span></b><span>Districts, approximately, in each monthly market monitoring round in Sudan, with 18 items tracked</span></div>
+      <div><b><span data-count="26">26</span></b><span>Countries covered by my two 2026 policy briefs: 8 in WAEMU and 18 in Eastern Africa</span></div>
+      <div><b><span data-count="8.6" data-dec="1">8.6</span><small>M</small></b><span>Children in multidimensional poverty in Côte d'Ivoire (N-MODA, EDS 2021)</span></div>
+      <div><b><span data-count="5">5</span></b><span>Countries of fieldwork and analysis: Benin, Côte d'Ivoire, Ghana, Nigeria and Sudan</span></div>
     </div>
   </div>
 </section>
 
-<div class="divider"></div>
-
-<footer>
-  <div class="eyebrow">Get in touch</div>
-  <h2>Open to research collaborations<br>and data &amp; policy analysis roles.</h2>
-  <div class="contact-links">
-    <a href="mailto:dkoumagnon@africanschoolofeconomics.com">Email</a>
-    <a href="https://www.linkedin.com/in/jesugnon" target="_blank" rel="noopener">LinkedIn</a>
-    <a href="https://github.com/JesugnonKoumagnon" target="_blank" rel="noopener">GitHub</a>
-    <a href="cv.html">CV</a>
+<section class="band panel" id="briefs">
+  <div class="wrap">
+    <div class="head">
+      <div>
+        <span class="label">New, December 2026</span>
+        <h2>Multidimensional poverty, climate and the economy</h2>
+        <p class="lede">Two regional policy briefs, 2022 to 2026, with outlooks for 2027. Each one puts poverty, climate, conflict and the food outlook on the same survey regions to see where they overlap. They describe patterns and do not test causes.</p>
+      </div>
+      <a class="btn" href="reports.html">Open the reader <span class="arrow">&rarr;</span></a>
+    </div>
+    <div class="feature">
+      <a class="fcard lift" href="reports.html#waemu">
+        <div class="cover"><img src="reports/waemu/cover.jpg" alt="Cover of the WAEMU policy brief" width="560" height="725" loading="lazy"></div>
+        <div>
+          <p class="meta">Policy brief · 8 countries · 14 pages</p>
+          <h3>WAEMU</h3>
+          <div class="big"><div><b>87.6M</b><span>multidimensionally poor</span></div><div><b>7</b><span>priority regions</span></div></div>
+          <p>Niger and Burkina Faso are in the top third on four of five measures. 5.7 million MPI-poor people live in the 7 regions where high poverty meets two or more stresses.</p>
+          <span class="more">Read the brief <span class="arrow">&rarr;</span></span>
+        </div>
+      </a>
+      <a class="fcard lift" href="reports.html#eastern-africa">
+        <div class="cover"><img src="reports/eastern-africa/cover.jpg" alt="Cover of the Eastern Africa policy brief" width="560" height="725" loading="lazy"></div>
+        <div>
+          <p class="meta">Policy brief · 18 countries · 16 pages</p>
+          <h3>Eastern Africa</h3>
+          <div class="big"><div><b>251.3M</b><span>multidimensionally poor</span></div><div><b>15</b><span>priority regions</span></div></div>
+          <p>40.9 million MPI-poor people live in the 15 priority regions, most of them in Ethiopia. FEWS NET projects Crisis or worse for February to May 2027 in areas home to 71.5 million people.</p>
+          <span class="more">Read the brief <span class="arrow">&rarr;</span></span>
+        </div>
+      </a>
+    </div>
   </div>
-  <div class="copyright">© 2026 Jesugnon David Janvier Koumagnon · Nairobi, Kenya · Last updated June 2026</div>
+</section>
+
+<section class="band" id="current">
+  <div class="wrap">
+    <div class="head">
+      <div>
+        <span class="label">Current work</span>
+        <h2>What I do at IMPACT Initiatives</h2>
+        <p class="lede">Data Officer since January 2026. Some assessments cover the whole of Sudan, others focus on specific regions. Pick one of the ten workstreams to see its scope and my role.</p>
+      </div>
+    </div>
+<div class="explorer"><ul class="ws-list" role="tablist" aria-orientation="vertical" aria-label="Current workstreams"><li><button class="ws-btn" role="tab" id="t-tmm" aria-controls="p-tmm" aria-selected="true" tabindex="0"><span>Targeted Market Monitoring (TMM)<small>Darfur and Kordofan, three rounds</small></span><span class="badge soon">January to March 2027</span></button></li>
+<li><button class="ws-btn" role="tab" id="t-pop" aria-controls="p-pop" aria-selected="false" tabindex="-1"><span>Population estimates<small>South and West Kordofan</small></span><span class="badge">Data collection under way</span></button></li>
+<li><button class="ws-btn" role="tab" id="t-jmmi" aria-controls="p-jmmi" aria-selected="false" tabindex="-1"><span>Joint Market Monitoring Initiative (JMMI)<small>Monthly, across Sudan</small></span><span class="badge">Monthly since July 2026</span></button></li>
+<li><button class="ws-btn" role="tab" id="t-dash" aria-controls="p-dash" aria-selected="false" tabindex="-1"><span>Dashboards and web scraping<small>JMMI and assessment data</small></span><span class="badge">Live</span></button></li>
+<li><button class="ws-btn" role="tab" id="t-sites" aria-controls="p-sites" aria-selected="false" tabindex="-1"><span>Site mapping and data mapping<small>Area Based Coordination</small></span><span class="badge">Since 2026</span></button></li>
+<li><button class="ws-btn" role="tab" id="t-mi" aria-controls="p-mi" aria-selected="false" tabindex="-1"><span>Movement intention surveys<small>Rounds 1 and 2</small></span><span class="badge">Rounds 1 and 2</span></button></li>
+<li><button class="ws-btn" role="tab" id="t-fsln" aria-controls="p-fsln" aria-selected="false" tabindex="-1"><span>Food Security, Livelihoods and Nutrition (FSLN)<small>10 localities in Kordofan</small></span><span class="badge">Since 2026</span></button></li>
+<li><button class="ws-btn" role="tab" id="t-msna" aria-controls="p-msna" aria-selected="false" tabindex="-1"><span>MSNA and Rapid Needs Assessment<small>Multi-Sector Needs Assessment</small></span><span class="badge">Since 2026</span></button></li>
+<li><button class="ws-btn" role="tab" id="t-mfcs" aria-controls="p-mfcs" aria-selected="false" tabindex="-1"><span>Market functionality case study<small>With the Cash Working Group</small></span><span class="badge">Report</span></button></li>
+<li><button class="ws-btn" role="tab" id="t-rflow" aria-controls="p-rflow" aria-selected="false" tabindex="-1"><span>R workflows, training and data protection<small>Across the assessment portfolio</small></span><span class="badge">Ongoing</span></button></li></ul><div><div class="ws-panel" role="tabpanel" id="p-tmm" aria-labelledby="t-tmm"><h3>Targeted Market Monitoring (TMM)</h3><p class="meta">FCDO-funded · 13 localities in 7 states · three rounds of data collection, January to March 2027</p><p>IMPACT is preparing a Targeted Market Monitoring exercise in several states of Sudan. It gives detailed market information at sub-locality level in markets targeted by multi-purpose cash assistance (MPCA), to inform and support partners' interventions. Data collection is done by CCS partners, focused on markets in their own intervention areas.</p>
+<ul class="pts">
+<li>Availability, prices and supply chain conditions of key food commodities.</li>
+<li>What drives them: fuel prices and availability, transport costs and availability, exchange rate changes, and other local and regional factors.</li>
+<li>The aim is a better understanding of why prices change, and what that means for how markets work and for household purchasing power.</li>
+</ul>
+<p class="note">Current coverage, localities per state (subject to change on partner request):</p>
+<div class="bars">
+<div class="bar"><span>North Darfur</span><i style="width:100%"></i><span>5</span></div>
+<div class="bar"><span>East Darfur</span><i style="width:40%"></i><span>2</span></div>
+<div class="bar"><span>South Kordofan</span><i style="width:40%"></i><span>2</span></div>
+<div class="bar"><span>West Kordofan</span><i style="width:20%"></i><span>1</span></div>
+<div class="bar"><span>Central Darfur</span><i style="width:20%"></i><span>1</span></div>
+<div class="bar"><span>South Darfur</span><i style="width:20%"></i><span>1</span></div>
+<div class="bar"><span>West Darfur</span><i style="width:20%"></i><span>1</span></div>
+</div><p class="role"><b>My role:</b> Research design, data collection tool, monitoring of data collection, quality checks (high-frequency checks), cleaning, analysis and a reader-friendly report.</p></div>
+<div class="ws-panel" role="tabpanel" id="p-pop" aria-labelledby="t-pop" hidden><h3>Population estimates</h3><p class="meta">General population and IDPs, county level · data collection and quality checks under way</p><p>A multi-method estimate of the general population and of internally displaced people (IDPs) in selected counties of South and West Kordofan. Three sources are combined and checked against each other, together with the 2019 census.</p>
+<ol class="steps">
+<li><span><b>Secondary-data model.</b> County (ADM2) population series from World Bank and WorldPop data, fitted on 2015 to 2025 only, because of a break in 2014 to 2015 linked to administrative changes and large-scale displacement (n = 11 years per county).</span></li>
+<li><span><b>Key informant interviews.</b> 79 planned: 61 in villages hosting IDPs and 18 in settlements and camps, with local authorities, camp management, NGOs and IDP representatives.</span></li>
+<li><span><b>Remote sensing.</b> For areas that cannot be reached: counting residential structures on high-resolution imagery and applying an average household size from the interviews.</span></li>
+<li><span><b>Triangulation.</b> Interview data first for IDPs; the model, adjusted with interviews, for the general population; remote sensing where no primary data exists. Then adjustments for arrivals, departures and new settlements.</span></li>
+</ol>
+<details class="more-d"><summary>How the forecasting model works</summary><div>
+<ul class="pts">
+<li>Six models per county on log population: ARIMA (order by AICc), ETS, Theta, random walk with drift, linear trend (TSLM) and a flat mean.</li>
+<li>Expanding-window cross-validation per county: train on the first 6 years, forecast year 7, add a year each fold, giving five one-step-ahead errors (2021 to 2025). The model with the lowest mean absolute error (MAE) is kept.</li>
+<li>The winning model is refit on 2015 to 2025 and forecasts 2026 to 2030, with 80% and 95% prediction intervals back-transformed with bias correction, so they are wider upward.</li>
+</ul></div></details><p class="role"><b>My role:</b> Population estimation, data collection monitoring and quality checks. Data collection and quality checks are ongoing.</p></div>
+<div class="ws-panel" role="tabpanel" id="p-jmmi" aria-labelledby="t-jmmi" hidden><h3>Joint Market Monitoring Initiative (JMMI)</h3><p class="meta">Six monthly rounds since July 2026 · about 60 districts · 18 food and non-food items · 1,300 to 2,000 traders · 60 to 200 enumerators, depending on access</p><ul class="pts">
+<li>Run each round from tool design and programming through data collection, daily data quality checks, cleaning, analysis and reporting, and manage the master analysis file behind the results.</li>
+<li>Rebuilt the cleaning in R. Daily checks flag price outliers against historical trends and any unit missing from the unit-of-measurement file. Cleaning logs are produced in Arabic and exported as formatted Excel files.</li>
+<li>Found that values were being converted twice and that some units did not match the tool, which left about 25% of the values wrong for tomatoes, onions, ful masri, water supply and vegetable oil. Moved the correction into the cleaning code.</li>
+<li>Rebuilt the missing-data and coverage files with monthly charts and a short guide on how to read them.</li>
+</ul><p class="role"><b>My role:</b> Data collection, cleaning, analysis, data quality checks and reporting.</p></div>
+<div class="ws-panel" role="tabpanel" id="p-dash" aria-labelledby="t-dash" hidden><h3>Dashboards and web scraping</h3><p class="meta">Two JMMI dashboards · R web scraping · information products for teams and partners</p><ul class="pts">
+<li><b>Live data collection dashboard</b> on the KoboToolbox API. It brings price checks and quality checks together and shows data problems and price coverage by district while collection is still running, so gaps are fixed during fieldwork.</li>
+<li><b>Findings dashboard</b> on the master analysis file, from December 2023 to now: prices, cost of living, market functionality, stocks and supply chains. Used by partners, donors and the team.</li>
+<li><b>Web scraping in R</b> to collect data from different websites.</li>
+<li>Designed dashboards and information products from assessment data for internal teams and external partners.</li>
+</ul>
+<p><a class="more" href="https://jesugnonkoumagnon.shinyapps.io/jmmi_sudan_dashboard_v4/" target="_blank" rel="noopener">Open the JMMI Sudan dashboard <span class="arrow">&rarr;</span></a></p><p class="role"><b>My role:</b> Design, build and upkeep of both dashboards and the scraping code.</p></div>
+<div class="ws-panel" role="tabpanel" id="p-sites" aria-labelledby="t-sites" hidden><h3>Site mapping and data mapping</h3><p class="meta">IDP site identification across Sudan · Area Based Coordination information system</p><ul class="pts">
+<li><b>Site mapping.</b> Mapped IDP sites across Sudan in a six-month identification exercise, counting individuals by gender and age group and recording their needs.</li>
+<li>Coded each site from its GPS coordinates (S, then the first four digits of the latitude and of the longitude).</li>
+<li>Checked by distance whether sites were genuine and whether a site had been entered twice, because enumerators can visit a site without knowing it is already covered, and removed the duplicates.</li>
+<li><b>Data mapping.</b> Reviewed the Area Based Coordination information management system that holds the 4W (who does what, where and when) and brings the existing information on Sudan into one dashboard used by partners.</li>
+</ul><p class="role"><b>My role:</b> Data collection supervision, site coding, duplicate checks and review of the information system.</p></div>
+<div class="ws-panel" role="tabpanel" id="p-mi" aria-labelledby="t-mi" hidden><h3>Movement intention surveys</h3><p class="meta">About 20 enumerators · about 400 people surveyed · one survey with UNHCR</p><ul class="pts">
+<li>Worked on the sampling.</li>
+<li>Monitored data collection and used daily high-frequency checks to catch inconsistencies. Fixed the tool between rounds.</li>
+<li>Helped prepare the training material for the enumerators.</li>
+<li>Did the analysis.</li>
+<li>Supported the move of one tool to UNHCR's server.</li>
+</ul><p class="role"><b>My role:</b> Sampling, data collection monitoring, high-frequency checks, training material and analysis.</p></div>
+<div class="ws-panel" role="tabpanel" id="p-fsln" aria-labelledby="t-fsln" hidden><h3>Food Security, Livelihoods and Nutrition (FSLN)</h3><p class="meta">10 localities in Kordofan</p><ul class="pts">
+<li>Worked on the research design, the tool and the sampling.</li>
+<li>Monitored data collection.</li>
+<li>When conflict closed some areas, went back to the design, adjusted the tool and replaced the affected locations in the sample.</li>
+<li>Cleaned and analysed the data and built the pivot tables.</li>
+<li>Set up InDesign data merge so the results go straight into the factsheets.</li>
+</ul><p class="role"><b>My role:</b> Design, tool, sampling, data collection monitoring, cleaning, analysis, pivot tables and factsheets.</p></div>
+<div class="ws-panel" role="tabpanel" id="p-msna" aria-labelledby="t-msna" hidden><h3>MSNA and Rapid Needs Assessment</h3><p class="meta">From sampling to analysis tables · IPC tables · pivot tables for reporting</p><ul class="pts">
+<li>Designed the sampling, prepared the tools and worked on the population estimates used in the assessment.</li>
+<li>Monitored data collection with high-frequency checks (HFC) and checked data quality.</li>
+<li>Cleaned the data based on the feedback from those checks.</li>
+<li>Created new indicators from the clean data.</li>
+<li>Ran the analysis and produced the IPC tables.</li>
+<li>Built pivot tables so the results are easy to use in reports.</li>
+</ul>
+<p><a class="more" href="https://repository.impact-initiatives.org/document/impact/4d3afef3/IMPACT_the-Kordofan-and-Blue-Nile-Regions-MSNA_Analysis-Tables_Nov-2026.xlsx" target="_blank" rel="noopener">Analysis tables, Kordofan and Blue Nile regions MSNA, November 2026 (Excel) <span class="arrow">&rarr;</span></a></p>
+<p class="note" style="margin-top:4px">These tables cover the part of the MSNA conducted by IMPACT.</p><p class="role"><b>My role:</b> Sampling, tools, data collection monitoring, data quality checks, cleaning, new indicators, analysis, IPC tables and pivot tables.</p></div>
+<div class="ws-panel" role="tabpanel" id="p-mfcs" aria-labelledby="t-mfcs" hidden><h3>Market functionality case study</h3><p class="meta">JMMI market data, January 2024 to April 2026 · household post-distribution monitoring, August to December 2024 · four localities</p><p>The study looks at how market functionality, prices and household outcomes relate to each other in a small number of localities. It joins two datasets. The JMMI monthly market survey gives each district a Market Functionality Score (MFS), the cost of the Minimum Expenditure Basket (MEB) and item prices. The Post-Distribution Monitoring (PDM) survey was run once, between August and December 2024, with households in localities that received cash assistance.</p>
+<p>Four localities were chosen because they appear in both datasets, have enough months of JMMI data to show a trend, and had critical market results at some point in the period: Al Genina (West Darfur), Sheikan (North Kordofan), Ed Daein (East Darfur) and Kadugli (South Kordofan).</p>
+<ol class="steps">
+<li><span><b>Do the MFS and the MEB move together?</b> The MEB is used as a % difference from the national median, so that inflation does not hide differences between places. Each locality is compared with its own average, the four localities are pooled, and the same test is run on the rest of the country. Further checks look at the next month's price and at each of the five MFS pillars.</span></li>
+<li><span><b>How do markets, prices and household outcomes interact?</b> Each PDM household is linked by ID to its registration survey, taken before any assistance, so it can be compared with itself before and after. Market conditions are added for context, with a check on how much the survey-month reading depends on the month chosen. Cash and voucher households are compared where both groups are large enough, after checking that they looked alike before assistance.</span></li>
+<li><span><b>Does assistance change how markets work?</b> 9 of the 13 assisted places had enough market data to compare before and after. Their change is set against the rest of the country over the same months.</span></li>
+</ol>
+<p><b>What the report found</b></p>
+<ul class="pts">
+<li><b>Markets and prices.</b> Across Sudan, districts whose markets function worse tend to have higher relative prices (correlation -0.14, p &lt; 0.001, 874 months, 73 districts). In the four localities this link is not present (-0.03, p = 0.797, 74 months). Nationally, the link is carried by the accessibility and affordability pillars; in the four localities no single pillar gives a reliable result.</li>
+<li><b>Early warning.</b> Nationally, a weak market score this month is followed by a higher relative price the next month (-0.17, p &lt; 0.001). In the four localities the same pattern appears but does not reach the usual threshold (-0.22, p = 0.061). The reverse link, from price to next month's market score, is weaker (-0.07, p = 0.039 nationally), so market functioning looks like the better early-warning sign.</li>
+<li><b>Households before and after assistance.</b> Food consumption scores rose in all four localities (p &lt; 0.001): Al Genina 32.7 to 43.6, Ed Daein 29.4 to 39.5, Kadugli 18.0 to 40.1, Sheikan 25.9 to 35.0. Ed Daein is the only locality where severe coping got worse (82.1% to 87.2%). Unmet food need fell most in Kadugli (97.2% to 45.7%) and rose slightly in Ed Daein and Sheikan.</li>
+<li><b>Markets and households together.</b> There is no consistent pattern between how much a market improved and how much households improved over the same period. Kadugli was almost entirely voucher-based, and the report sees this as the most likely reason its results held up despite the most expensive market of the four.</li>
+<li><b>Cash or voucher.</b> In Al Genina, voucher households gained more food consumption points than cash households (+17.3 against +10.5), but the difference is not significant (p = 0.079). In Ed Daein the two groups improved by almost the same amount (p = 0.287).</li>
+<li><b>Assistance and markets.</b> Market health improved in all 9 assisted places that could be checked (typical change +13.3), against +0.4 in the rest of the country over the same months. With so few places, the report cannot say this extra gain is more than chance, or that cash or vouchers caused it rather than a wider recovery. Cash-heavy and voucher-heavy places showed similar gains.</li>
+</ul>
+<p class="note" style="margin-top:4px">Limits set out in the report: each locality has only 14 to 25 months of market data, the household survey was run once, and Ed Daein and Kadugli were each surveyed in a single month, so their market readings change with the window used (Ed Daein: -2.0% in the survey month, +22.8% with the months around it).</p>
+<p>I took part in the methodology discussions with partners and the Cash Working Group, and shared the report with the group.</p><p class="role"><b>My role:</b> Analysis and report writing.</p></div>
+<div class="ws-panel" role="tabpanel" id="p-rflow" aria-labelledby="t-rflow" hidden><h3>R workflows, training and data protection</h3><p class="meta">Shared R workflows · staff training · personal data protection</p><ul class="pts">
+<li>Designed and maintained R-based workflows for data cleaning, descriptive statistics, hypothesis testing, correlation, and regression analysis, used across the assessment portfolio; trained assessment staff on these practices.</li>
+<li>Trained assessment team members on Excel and pivot tables.</li>
+<li>For site mapping, the MSNA and the food security assessment, removed personal data (PII) from the raw datasets and the cleaning files and kept it out of the analysis. Partners receive data only after completing a data protection form, with access by one-time code.</li>
+</ul><p class="role"><b>My role:</b> Workflow design, training and data protection.</p></div></div></div>
+    <p class="note">Apart from the public dashboard, the MSNA analysis tables and the market functionality case study, findings and data from these assessments are not published here, out of respect for data sensitivity and organisational policy. Entries describe scope, methods and my role.</p>
+  </div>
+</section>
+
+<section class="band night" id="where">
+  <div class="wrap mapgrid">
+    <div>
+      <span class="label">Where</span>
+      <h2>Where I work and what I cover</h2>
+      <p class="lede">Click a country to see the work there.</p>
+      <div class="map lift" id="map">
+        <ul class="legend">
+          <li><i class="k4"></i>Base</li>
+          <li><i class="k3"></i>Worked</li>
+          <li><i class="k2"></i>Research</li>
+          <li><i class="k1"></i>Covered by a 2026 brief</li>
+        </ul>
+      </div>
+    </div>
+    <div>
+      <div class="cpanel" id="cpanel" aria-live="polite"></div>
+      <div class="chiprow" role="group" aria-label="Jump to a country">
+        <button type="button" data-country="SDN" aria-pressed="true">Sudan</button>
+        <button type="button" data-country="KEN" aria-pressed="false">Kenya</button>
+        <button type="button" data-country="BEN" aria-pressed="false">Benin</button>
+        <button type="button" data-country="CIV" aria-pressed="false">Côte d'Ivoire</button>
+        <button type="button" data-country="GHA" aria-pressed="false">Ghana</button>
+        <button type="button" data-country="NGA" aria-pressed="false">Nigeria</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="projects">
+  <div class="wrap">
+    <div class="head">
+      <div><span class="label">Selected work</span><h2>Research and applied projects</h2></div>
+      <a class="btn" href="research.html">All research <span class="arrow">&rarr;</span></a>
+    </div>
+    <div class="plist">
+      <a class="pcard lift" href="research.html#unicef"><span class="yr">2024 to 2025 · UNICEF</span><h3>N-MODA: child poverty in Côte d'Ivoire</h3><p>Led the analysis behind the national report: 8.6 million children, 62.5% of those under 18, live in multidimensional poverty.</p><span class="go">Read more <span class="arrow">&rarr;</span></span></a>
+      <a class="pcard lift" href="research.html#nigeria"><span class="yr">2025 · Policy brief</span><h3>Social protection registers in Nigeria</h3><p>Across 37 states, 47.4% of the poor are not registered for assistance, and in some states enrolment exceeds the number of poor people.</p><span class="go">Read more <span class="arrow">&rarr;</span></span></a>
+      <a class="pcard lift" href="research.html#cervical"><span class="yr">2025 · MSc thesis</span><h3>Deep learning for cervical cancer screening</h3><p>With clinicians in Parakou: the best of three models reached 89.17% accuracy and became a real-time web tool in four languages.</p><span class="go">Read more <span class="arrow">&rarr;</span></span></a>
+      <a class="pcard lift" href="research.html#lakechad"><span class="yr">2024 · Working paper</span><h3>Climate and Boko Haram violence around Lake Chad</h3><p>Panel models over 92 districts in 4 countries (2009 to 2022) linking drought and temperature anomalies to conflict intensity.</p><span class="go">Read more <span class="arrow">&rarr;</span></span></a>
+      <a class="pcard lift" href="research.html#socioeco"><span class="yr">2024 to 2025 · UNICEF</span><h3>Budgets, growth and child well-being</h3><p>Despite 44% real GDP growth (2019 to 2024), the social sector share of Côte d'Ivoire's budget fell from 28.7% to 22.7%.</p><span class="go">Read more <span class="arrow">&rarr;</span></span></a>
+      <a class="pcard lift" href="research.html#firmtraining"><span class="yr">2025 · Impact evaluation</span><h3>A training programme and firm performance</h3><p>In a panel of 498 firms (2010 to 2019), revenue rose by about 37.6% for firms that took part, with no significant change in employment.</p><span class="go">Read more <span class="arrow">&rarr;</span></span></a>
+      <a class="pcard lift" href="research.html#poultry"><span class="yr">2026 · App</span><h3>Andale Poultry</h3><p>A phone app that lets poultry farmers log expenses and flock health, installable to the home screen.</p><span class="go">Read more <span class="arrow">&rarr;</span></span></a>
+    </div>
+  </div>
+</section>
+
+<section class="band panel" id="toolkit">
+  <div class="wrap">
+    <div class="head"><div><span class="label">Toolkit</span><h2>Methods, tools and data</h2></div></div>
+    <div class="kit">
+      <div class="lift"><h3>Field data and quality</h3><ul><li>KoboToolbox, ODK, CsPro, Survey Solutions</li><li>High-frequency checks and cleaning logs</li><li>Sampling and questionnaire design</li><li>Enumerator training and supervision</li></ul></div>
+      <div class="lift"><h3>Econometrics and evaluation</h3><ul><li>Panel fixed effects, spatial lag</li><li>Difference-in-differences, RDD</li><li>RCT fieldwork and impact evaluation</li><li>Time-series forecasting</li></ul></div>
+      <div class="lift"><h3>Data and machine learning</h3><ul><li>Multidimensional poverty (MPI, MODA)</li><li>Satellite and climate data (MODIS, CHIRPS, ERA5, SPEI)</li><li>Deep learning (CNN, transfer learning)</li><li>Web scraping in R</li></ul></div>
+      <div class="lift"><h3>Languages and reporting</h3><ul><li>R, Stata, Python, SQL, SPSS</li><li>Power BI, R Shiny, KoboToolbox API</li><li>QGIS, InDesign data merge, LaTeX</li><li>French and English (C1)</li></ul></div>
+    </div>
+  </div>
+</section>
+</main>
+<footer id="contact">
+  <div class="wrap">
+    <div><p class="label">Get in touch</p><h2>Open to research collaborations and <em>data and policy roles.</em></h2></div>
+    <div class="contact">
+      <a href="mailto:dkoumagnon@africanschoolofeconomics.com">Email <span class="arrow">&rarr;</span></a>
+      <span class="mail">dkoumagnon@africanschoolofeconomics.com</span>
+      <a href="https://www.linkedin.com/in/jesugnon" target="_blank" rel="noopener">LinkedIn <span class="arrow">&rarr;</span></a>
+      <a href="https://github.com/JesugnonKoumagnon" target="_blank" rel="noopener">GitHub <span class="arrow">&rarr;</span></a>
+    </div>
+    <p class="copy">&copy; 2026 Jesugnon David Janvier Koumagnon &middot; Nairobi, Kenya &middot; Last updated December 2026</p>
+  </div>
 </footer>
-
-
-<script>
-  (function(){
-    var nav = document.querySelector('nav');
-    if(nav){ window.addEventListener('scroll', function(){ nav.classList.toggle('scrolled', window.scrollY > 10); }, {passive:true}); }
-    var els = document.querySelectorAll('.focus-card,.project-row,.entry,.paper,.code-card,.glossary-card,.talk-item,.cert-item');
-    var io = new IntersectionObserver(function(entries){
-      entries.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add('in-view'); io.unobserve(e.target); } });
-    }, {threshold:0.08, rootMargin:'0px 0px -40px 0px'});
-    els.forEach(function(el,i){ el.style.transitionDelay = ((i % 4) * 70) + 'ms'; io.observe(el); });
-  })();
-</script>
-
-<script>
-  (function(){
-    var bar = document.getElementById('scrollProgress');
-    function update(){
-      var h = document.documentElement;
-      var scrolled = h.scrollTop;
-      var height = h.scrollHeight - h.clientHeight;
-      var pct = height > 0 ? (scrolled / height) * 100 : 0;
-      if (bar) bar.style.width = pct + '%';
-    }
-    window.addEventListener('scroll', update, {passive:true});
-    window.addEventListener('resize', update);
-    update();
-  })();
-</script>
-
-<script>
-  (function(){
-    var counters = document.querySelectorAll('.count');
-    function animateCount(el){
-      var target = parseFloat(el.getAttribute('data-target'));
-      var decimals = parseInt(el.getAttribute('data-decimals') || '0', 10);
-      var duration = 1400;
-      var start = null;
-      function step(ts){
-        if(!start) start = ts;
-        var progress = Math.min((ts - start) / duration, 1);
-        var eased = 1 - Math.pow(1 - progress, 3);
-        var value = target * eased;
-        el.textContent = value.toFixed(decimals);
-        if(progress < 1){ requestAnimationFrame(step); } else { el.textContent = target.toFixed(decimals); }
-      }
-      requestAnimationFrame(step);
-    }
-    var cio = new IntersectionObserver(function(entries){
-      entries.forEach(function(e){ if(e.isIntersecting){ animateCount(e.target); cio.unobserve(e.target); } });
-    }, {threshold:0.5});
-    counters.forEach(function(el){ cio.observe(el); });
-  })();
-</script>
+<script src="assets/map-data.js"></script>
+<script src="assets/site.js"></script>
 </body>
 </html>
